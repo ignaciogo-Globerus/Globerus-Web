@@ -9,10 +9,15 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Globerus — Entrena con constancia">
   <meta property="og:description" content="Un plan ciclista sencillo y estructurado según tu objetivo y el tiempo disponible. La clave es poder mantenerlo con constancia.">
+  <meta property="og:url" content="https://globerus.com/">
+  <meta property="og:image" content="https://globerus.com/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://globerus.com/">
+  <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/logo.png">
   <link rel="apple-touch-icon" href="img/logo.png">
 </head>
@@ -23,14 +28,13 @@
   <header class="header">
     <div class="container header-inner">
       <a href="#" class="brand">
-        <img src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
+        <img width="368" height="368" src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
         <span class="logo-text">globerus</span>
       </a>
       <nav class="nav-menu" id="navMenu">
         <a href="#filosofia">Filosofía</a>
         <a href="#pantallas">Pantallas</a>
         <a href="#rodillo">Entreno con voz</a>
-        <a href="#modos">Modos de entreno</a>
         <a href="#como-funciona">Cómo funciona</a>
         <a href="instrucciones-importacion-plan.html">Importar Plan Propio</a>
         <a href="#faq">Soporte y FAQ</a>
@@ -57,7 +61,7 @@
 
       <div class="hero-actions">
         <a href="#proximamente" onclick="openLaunchModal(event)" class="btn btn-primary btn-lg btn-icon-row btn-google-play">
-          <img src="img/google-play-store-badge.svg" alt="Google Play" class="btn-play-badge-img">
+          <img width="180" height="53" src="img/google-play-store-badge.svg" alt="Google Play" class="btn-play-badge-img" loading="lazy" decoding="async">
           <span class="btn-text">Descubre cómo funciona</span>
         </a>
       </div>
@@ -98,7 +102,7 @@
           <div class="phone-mockup">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <img src="img/hero-rodillo.jpg" alt="Entrenar en rodillo con voz y temporizador en Globerus" loading="eager">
+              <img width="585" height="1266" src="img/hero-rodillo.webp?v=3" alt="Entrenar en rodillo con voz y temporizador en Globerus" loading="eager">
             </div>
           </div>
         </div>
@@ -112,7 +116,7 @@
           <div class="phone-mockup">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <img src="img/hero-hoy.jpg" alt="Pantalla principal Hoy con el puerto de la temporada en Globerus" loading="eager">
+              <img width="585" height="1163" src="img/hero-hoy.webp" alt="Pantalla principal Hoy con el puerto de la temporada en Globerus" loading="eager">
             </div>
           </div>
         </div>
@@ -126,7 +130,7 @@
           <div class="phone-mockup">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <img src="img/hero-puerto.jpg" alt="El puerto de la temporada y progreso en Globerus" loading="eager">
+              <img width="585" height="1266" src="img/hero-puerto.webp" alt="El puerto de la temporada y progreso en Globerus" loading="eager">
             </div>
           </div>
         </div>
@@ -157,8 +161,8 @@
       </div>
 
       <div class="comparison-grid">
-        <!-- Tarjeta Pro tradicional -->
-        <div class="comp-card comp-card-pro">
+        <!-- Tarjeta: lo que suele fallar -->
+        <div class="comp-card comp-card-fallo">
           <div class="comp-badge bad">Lo que suele fallar</div>
           <h3>Demasiada complejidad, poca continuidad</h3>
           <ul class="comp-list">
@@ -238,10 +242,10 @@
           </ul>
         </div>
         <div class="feature-media">
-          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/hero-hoy.jpg', 'Pantalla Hoy')">
+          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/hero-hoy.webp', 'Pantalla Hoy')">
             <div class="phone-mockup sm">
               <div class="phone-notch"></div>
-              <img src="img/hero-hoy.jpg" alt="Pantalla Hoy en Globerus">
+              <img width="585" height="1163" src="img/hero-hoy.webp" alt="Pantalla Hoy en Globerus">
             </div>
             <span class="zoom-hint">🔍 Toca para ampliar</span>
           </div>
@@ -267,17 +271,17 @@
           </ul>
         </div>
         <div class="feature-media two-phones">
-          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/semanas-plan.jpg', 'Semana del plan y sesiones clave')">
+          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/semanas-plan.webp', 'Semana del plan y sesiones clave')">
             <div class="phone-mockup sm">
               <div class="phone-notch"></div>
-              <img src="img/semanas-plan.jpg" alt="Vista de semanas en Globerus">
+              <img width="585" height="1298" src="img/semanas-plan.webp" alt="Vista de semanas en Globerus" loading="lazy" decoding="async">
             </div>
             <span class="zoom-hint">🔍 Vista de semana</span>
           </div>
-          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/semanas-ajustar.jpg', 'Plan B y Ajustes')">
+          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/semanas-ajustar.webp', 'Plan B y Ajustes')">
             <div class="phone-mockup sm">
               <div class="phone-notch"></div>
-              <img src="img/semanas-ajustar.jpg" alt="Plan B y ajustes en Globerus">
+              <img width="585" height="1266" src="img/semanas-ajustar.webp" alt="Plan B y ajustes en Globerus" loading="lazy" decoding="async">
             </div>
             <span class="zoom-hint">🔍 Ajustar sesión</span>
           </div>
@@ -295,7 +299,7 @@
           </p>
           <ul class="feature-points">
             <li><strong>En el rodillo:</strong> Números grandes con tus vatios, pulsaciones o zona. La voz te canta el inicio de cada serie, avisa a 10 segundos del final y te dice cuándo descansar.</li>
-            <li><strong>En gimnasia y gimnasio:</strong> Cada ejercicio con su dibujo, cómo se hace y las repeticiones. Marca <em>✓ Serie hecha</em> o activa el ritmo automático; el descanso entre series se cuenta solo.</li>
+            <li><strong>En casa o en gimnasio:</strong> Cada ejercicio con su dibujo, cómo se hace y las repeticiones. Marca <em>✓ Serie hecha</em> o activa el ritmo automático; el descanso entre series se cuenta solo.</li>
             <li><strong>En los estiramientos:</strong> Cronómetro por ejercicio y por lado, con aviso de voz para cambiar de pierna.</li>
             <li><strong>Frases de aliento en el momento justo:</strong> En los últimos segundos de las series duras te suelta ese empujón: <em>"¡Últimos segundos, ya casi está!"</em>.</li>
             <li><strong>Pitidos 3-2-1, vibración y pantalla siempre encendida:</strong> Para que no tengas ni que mirar el móvil.</li>
@@ -303,17 +307,17 @@
           </ul>
         </div>
         <div class="feature-media two-phones">
-          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/hero-rodillo.jpg', 'Rodillo en vivo')">
+          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/hero-rodillo.webp?v=3', 'Rodillo en vivo')">
             <div class="phone-mockup sm">
               <div class="phone-notch"></div>
-              <img src="img/hero-rodillo.jpg" alt="Sesión de rodillo guiada con voz">
+              <img width="585" height="1266" src="img/hero-rodillo.webp?v=3" alt="Sesión de rodillo guiada con voz">
             </div>
             <span class="zoom-hint">🔍 Sesión en rodillo</span>
           </div>
-          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/gimnasia-guiada.jpg', 'Gimnasia guiada con voz')">
+          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/gimnasia-guiada.webp', 'Gimnasia guiada con voz')">
             <div class="phone-mockup sm">
               <div class="phone-notch"></div>
-              <img src="img/gimnasia-guiada.jpg" alt="Gimnasia en casa guiada con voz y dibujo del ejercicio en Globerus">
+              <img width="864" height="1910" src="img/gimnasia-guiada.webp" alt="Gimnasia en casa guiada con voz y dibujo del ejercicio en Globerus" loading="lazy" decoding="async">
             </div>
             <span class="zoom-hint">🔍 Gimnasia guiada</span>
           </div>
@@ -336,9 +340,9 @@
             </ul>
           </div>
           <div class="modo-img-box">
-            <div class="phone-mockup sm" onclick="openModal('img/modo-pulso.jpg', 'Modo Pulso en Globerus')">
+            <div class="phone-mockup sm" onclick="openModal('img/modo-pulso.webp', 'Modo Pulso en Globerus')">
               <div class="phone-notch"></div>
-              <img src="img/modo-pulso.jpg" alt="Modo pulso en Globerus">
+              <img width="780" height="1640" src="img/modo-pulso.webp" alt="Modo pulso en Globerus" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -359,9 +363,9 @@
             </ul>
           </div>
           <div class="modo-img-box">
-            <div class="phone-mockup sm" onclick="openModal('img/semanas-plan.jpg', 'Detalle de sesión por vatios')">
+            <div class="phone-mockup sm" onclick="openModal('img/semanas-plan.webp', 'Detalle de sesión por vatios')">
               <div class="phone-notch"></div>
-              <img src="img/semanas-plan.jpg" alt="Detalle de sesión de vatios en Globerus">
+              <img width="585" height="1298" src="img/semanas-plan.webp" alt="Detalle de sesión de vatios en Globerus" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -432,6 +436,193 @@
     </div>
   </section>
 
+
+  <!-- TU MARCHA -->
+  <section id="tu-marcha" class="section section-marcha">
+    <div class="container">
+      <div class="section-header">
+        <span class="pill-label">🏁 Tu marcha</span>
+        <h2>El plan te lleva a la marcha. Globerus te ayuda a correrla.</h2>
+        <p class="section-subtitle">
+          Sin complicar tu día a día: el plan sigue siendo igual de sencillo y funciona igual con vatios, pulso o sensaciones. Además tienes herramientas para <strong>tu marcha concreta</strong>: sus puertos, tu tiempo, a qué ritmo subir y cómo saber si estás mejorando.
+        </p>
+      </div>
+
+      <div class="mx-layout">
+        <div class="mx-media">
+          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/dia-d.webp', 'Día D: tu marcha antes de correrla')">
+            <div class="phone-mockup sm">
+              <div class="phone-notch"></div>
+              <img width="864" height="1876" src="img/dia-d.webp" alt="Pantalla Día D de Globerus con el perfil de la Quebrantahuesos" loading="lazy">
+            </div>
+            <span class="zoom-hint">🔍 Toca para ampliar</span>
+          </div>
+        </div>
+
+        <div class="mx-grid">
+          <div class="mx-card mx-card-main">
+            <span class="mx-card-tag">Día D</span>
+            <h3>Tu marcha, antes de correrla</h3>
+            <p>El perfil real con sus puertos, cuánto tardarías hoy con tu FTP y tu peso, a qué hora pasas por cada cima y a qué intensidad subir cada puerto para llegar en tu tiempo objetivo: en <strong>vatios, pulsaciones o sensaciones (1-10)</strong>, según cómo entrenes.</p>
+          </div>
+          <div class="mx-card">
+            <span class="mx-card-tag">Puertos de tu marcha</span>
+            <h3>Súbelos antes, en el rodillo</h3>
+            <p>Los puertos de tu marcha se cargan solos. Entrénalos en casa tramo a tramo, con colores por pendiente y la intensidad de cada rampa en vatios, pulso o sensaciones.</p>
+          </div>
+          <div class="mx-card">
+            <span class="mx-card-tag">Test de forma</span>
+            <h3>Saber si mejoras de verdad</h3>
+            <p>Un test guiado por voz que actualiza tus zonas, entrenes con potenciómetro, pulsómetro o por sensaciones. Sin adivinar: el plan se ajusta a cómo estás hoy.</p>
+          </div>
+          <div class="mx-card mx-card-wide">
+            <div class="mx-card-text">
+              <span class="mx-card-tag">Marchas intermedias</span>
+              <h3>Otra marcha antes de la grande</h3>
+              <p>Añade una prueba previa y el plan la integra: llegas fresco a ella y sigues después sin perder el hilo. En el puerto de tu temporada la verás como una banderita a mitad de subida, camino de tu gran objetivo.</p>
+            </div>
+            <div class="mx-card-shot" role="button" tabindex="0" onclick="openModal('img/marcha-intermedia.webp', 'Marcha intermedia en el puerto de tu temporada')">
+              <img width="864" height="1472" src="img/marcha-intermedia.webp" alt="El puerto de la temporada con una marcha intermedia marcada con banderita" loading="lazy">
+              <span class="zoom-hint">🔍 Toca para ampliar</span>
+            </div>
+          </div>
+          <div class="mx-card">
+            <span class="mx-card-tag">Métricas avanzadas</span>
+            <h3>FTP, forma y frescura</h3>
+            <p>FTP y VO2máx estimados semana a semana, y el equilibrio entre forma, cansancio y frescura.</p>
+          </div>
+          <div class="mx-card">
+            <span class="mx-card-tag">Widget</span>
+            <h3>Lo de hoy, sin abrir la app</h3>
+            <p>Lo que toca entrenar en la pantalla de inicio de tu móvil.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mx-marchas-carrusel" aria-label="Marchas con perfil y puertos">
+        <p class="mc-tit"><b>38 marchas</b> listas con su perfil, sus puertos y tu tiempo estimado <span class="mx-more">y más en camino</span></p>
+        <div class="mc-wrap">
+        <button class="mc-arr mc-prev" type="button" aria-label="Marchas anteriores">‹</button>
+        <button class="mc-arr mc-next" type="button" aria-label="Más marchas">›</button>
+        <div class="mc-vp" tabindex="0">
+          <ul class="mc-track">
+          <li class="mc-card"><span class="mc-n">Ibercaja Quebrantahuesos</span><span class="mc-s">Sabiñánigo (Huesca)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,32.7 3.3,32.3 6.7,31.2 10.0,30.5 13.3,30.2 16.7,31.1 20.0,32.1 23.3,31.4 26.7,29.0 30.0,28.7 33.3,26.9 36.7,25.5 40.0,22.1 43.3,17.4 46.7,13.2 50.0,13.4 53.3,18.9 56.7,25.0 60.0,29.7 63.3,33.6 66.7,37.0 70.0,38.6 73.3,40.4 76.7,41.6 80.0,42.3 83.3,43.2 86.7,43.8 90.0,44.0 93.3,40.4 96.7,32.3 100.0,26.7 103.3,29.7 106.7,33.6 110.0,40.3 113.3,41.1 116.7,40.5 120.0,39.2 123.3,36.8 126.7,34.8 130.0,31.1 133.3,26.8 136.7,21.9 140.0,19.8 143.3,16.4 146.7,10.2 150.0,6.0 153.3,10.3 156.7,13.7 160.0,18.0 163.3,22.0 166.7,23.0 170.0,24.4 173.3,20.7 176.7,24.6 180.0,28.0 183.3,30.0 186.7,31.0 190.0,30.9 193.3,31.1 196.7,31.5 200.0,32.0 200,46"/><polyline points="0.0,32.7 3.3,32.3 6.7,31.2 10.0,30.5 13.3,30.2 16.7,31.1 20.0,32.1 23.3,31.4 26.7,29.0 30.0,28.7 33.3,26.9 36.7,25.5 40.0,22.1 43.3,17.4 46.7,13.2 50.0,13.4 53.3,18.9 56.7,25.0 60.0,29.7 63.3,33.6 66.7,37.0 70.0,38.6 73.3,40.4 76.7,41.6 80.0,42.3 83.3,43.2 86.7,43.8 90.0,44.0 93.3,40.4 96.7,32.3 100.0,26.7 103.3,29.7 106.7,33.6 110.0,40.3 113.3,41.1 116.7,40.5 120.0,39.2 123.3,36.8 126.7,34.8 130.0,31.1 133.3,26.8 136.7,21.9 140.0,19.8 143.3,16.4 146.7,10.2 150.0,6.0 153.3,10.3 156.7,13.7 160.0,18.0 163.3,22.0 166.7,23.0 170.0,24.4 173.3,20.7 176.7,24.6 180.0,28.0 183.3,30.0 186.7,31.0 190.0,30.9 193.3,31.1 196.7,31.5 200.0,32.0"/></svg><span class="mc-d"><b>200 km</b> · 3500 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">La Marmotte Granfondo Alpes</span><span class="mc-s">Bourg-d'Oisans (Francia)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,39.3 3.3,39.2 6.7,39.5 10.0,39.4 13.3,38.4 16.7,37.7 20.0,34.9 23.3,30.0 26.7,30.5 30.0,26.6 33.3,23.1 36.7,20.5 40.0,20.3 43.3,19.4 46.7,24.1 50.0,29.0 53.3,32.2 56.7,34.3 60.0,38.4 63.3,42.3 66.7,44.0 70.0,43.4 73.3,43.2 76.7,42.7 80.0,42.1 83.3,40.3 86.7,39.9 90.0,39.6 93.3,37.4 96.7,33.0 100.0,29.2 103.3,25.8 106.7,24.6 110.0,26.9 113.3,24.3 116.7,22.5 120.0,18.5 123.3,15.0 126.7,10.4 130.0,6.0 133.3,7.2 136.7,10.6 140.0,14.5 143.3,16.9 146.7,20.2 150.0,23.5 153.3,25.7 156.7,28.0 160.0,29.8 163.3,32.1 166.7,32.9 170.0,33.8 173.3,35.3 176.7,35.3 180.0,38.8 183.3,39.0 186.7,36.1 190.0,31.5 193.3,27.7 196.7,23.3 200.0,19.7 200,46"/><polyline points="0.0,39.3 3.3,39.2 6.7,39.5 10.0,39.4 13.3,38.4 16.7,37.7 20.0,34.9 23.3,30.0 26.7,30.5 30.0,26.6 33.3,23.1 36.7,20.5 40.0,20.3 43.3,19.4 46.7,24.1 50.0,29.0 53.3,32.2 56.7,34.3 60.0,38.4 63.3,42.3 66.7,44.0 70.0,43.4 73.3,43.2 76.7,42.7 80.0,42.1 83.3,40.3 86.7,39.9 90.0,39.6 93.3,37.4 96.7,33.0 100.0,29.2 103.3,25.8 106.7,24.6 110.0,26.9 113.3,24.3 116.7,22.5 120.0,18.5 123.3,15.0 126.7,10.4 130.0,6.0 133.3,7.2 136.7,10.6 140.0,14.5 143.3,16.9 146.7,20.2 150.0,23.5 153.3,25.7 156.7,28.0 160.0,29.8 163.3,32.1 166.7,32.9 170.0,33.8 173.3,35.3 176.7,35.3 180.0,38.8 183.3,39.0 186.7,36.1 190.0,31.5 193.3,27.7 196.7,23.3 200.0,19.7"/></svg><span class="mc-d"><b>177 km</b> · 5000 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Maratona dles Dolomites</span><span class="mc-s">La Villa (Italia)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,39.2 3.3,36.2 6.7,33.3 10.0,26.6 13.3,21.8 16.7,26.6 20.0,31.3 23.3,25.0 26.7,17.8 30.0,11.4 33.3,6.0 36.7,12.8 40.0,18.5 43.3,21.7 46.7,13.8 50.0,7.2 53.3,11.5 56.7,18.3 60.0,17.9 63.3,15.4 66.7,11.0 70.0,17.6 73.3,24.7 76.7,30.3 80.0,35.0 83.3,29.5 86.7,23.3 90.0,24.1 93.3,31.2 96.7,36.2 100.0,38.4 103.3,37.9 106.7,38.7 110.0,37.9 113.3,38.3 116.7,43.2 120.0,40.1 123.3,39.9 126.7,44.0 130.0,34.6 133.3,25.3 136.7,17.0 140.0,7.7 143.3,13.3 146.7,20.8 150.0,29.2 153.3,35.7 156.7,32.3 160.0,27.9 163.3,24.9 166.7,17.9 170.0,12.3 173.3,8.7 176.7,17.6 180.0,24.3 183.3,30.2 186.7,35.0 190.0,37.3 193.3,37.5 196.7,37.7 200.0,35.5 200,46"/><polyline points="0.0,39.2 3.3,36.2 6.7,33.3 10.0,26.6 13.3,21.8 16.7,26.6 20.0,31.3 23.3,25.0 26.7,17.8 30.0,11.4 33.3,6.0 36.7,12.8 40.0,18.5 43.3,21.7 46.7,13.8 50.0,7.2 53.3,11.5 56.7,18.3 60.0,17.9 63.3,15.4 66.7,11.0 70.0,17.6 73.3,24.7 76.7,30.3 80.0,35.0 83.3,29.5 86.7,23.3 90.0,24.1 93.3,31.2 96.7,36.2 100.0,38.4 103.3,37.9 106.7,38.7 110.0,37.9 113.3,38.3 116.7,43.2 120.0,40.1 123.3,39.9 126.7,44.0 130.0,34.6 133.3,25.3 136.7,17.0 140.0,7.7 143.3,13.3 146.7,20.8 150.0,29.2 153.3,35.7 156.7,32.3 160.0,27.9 163.3,24.9 166.7,17.9 170.0,12.3 173.3,8.7 176.7,17.6 180.0,24.3 183.3,30.2 186.7,35.0 190.0,37.3 193.3,37.5 196.7,37.7 200.0,35.5"/></svg><span class="mc-d"><b>138 km</b> · 4230 m · 8 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Mallorca 312 OK Mobility</span><span class="mc-s">Mallorca</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,43.9 3.3,43.6 6.7,44.0 10.0,43.4 13.3,40.8 16.7,36.2 20.0,20.9 23.3,16.4 26.7,9.6 30.0,16.5 33.3,7.1 36.7,6.0 40.0,19.9 43.3,37.4 46.7,38.0 50.0,37.1 53.3,31.0 56.7,24.5 60.0,18.9 63.3,28.6 66.7,38.5 70.0,34.6 73.3,28.6 76.7,34.2 80.0,30.0 83.3,36.4 86.7,34.9 90.0,31.4 93.3,27.7 96.7,23.1 100.0,28.9 103.3,36.0 106.7,38.5 110.0,37.6 113.3,37.4 116.7,32.9 120.0,31.6 123.3,36.9 126.7,36.1 130.0,38.2 133.3,42.0 136.7,43.6 140.0,43.9 143.3,43.0 146.7,41.2 150.0,39.7 153.3,40.9 156.7,39.3 160.0,37.2 163.3,41.2 166.7,37.8 170.0,40.0 173.3,35.0 176.7,31.6 180.0,35.1 183.3,37.0 186.7,37.5 190.0,43.2 193.3,42.2 196.7,43.6 200.0,43.9 200,46"/><polyline points="0.0,43.9 3.3,43.6 6.7,44.0 10.0,43.4 13.3,40.8 16.7,36.2 20.0,20.9 23.3,16.4 26.7,9.6 30.0,16.5 33.3,7.1 36.7,6.0 40.0,19.9 43.3,37.4 46.7,38.0 50.0,37.1 53.3,31.0 56.7,24.5 60.0,18.9 63.3,28.6 66.7,38.5 70.0,34.6 73.3,28.6 76.7,34.2 80.0,30.0 83.3,36.4 86.7,34.9 90.0,31.4 93.3,27.7 96.7,23.1 100.0,28.9 103.3,36.0 106.7,38.5 110.0,37.6 113.3,37.4 116.7,32.9 120.0,31.6 123.3,36.9 126.7,36.1 130.0,38.2 133.3,42.0 136.7,43.6 140.0,43.9 143.3,43.0 146.7,41.2 150.0,39.7 153.3,40.9 156.7,39.3 160.0,37.2 163.3,41.2 166.7,37.8 170.0,40.0 173.3,35.0 176.7,31.6 180.0,35.1 183.3,37.0 186.7,37.5 190.0,43.2 193.3,42.2 196.7,43.6 200.0,43.9"/></svg><span class="mc-d"><b>312 km</b> · 5050 m · 10 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Desafío Lagos de Covadonga</span><span class="mc-s">Cangas de Onís (Asturias)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,41.9 3.3,42.3 6.7,42.5 10.0,42.4 13.3,42.8 16.7,42.7 20.0,43.4 23.3,42.9 26.7,43.4 30.0,43.4 33.3,43.5 36.7,43.6 40.0,43.7 43.3,43.5 46.7,43.0 50.0,42.8 53.3,42.3 56.7,42.3 60.0,41.9 63.3,42.1 66.7,42.8 70.0,43.1 73.3,44.0 76.7,42.6 80.0,43.1 83.3,43.3 86.7,42.7 90.0,42.4 93.3,42.8 96.7,41.1 100.0,37.3 103.3,32.6 106.7,28.6 110.0,30.5 113.3,34.4 116.7,39.8 120.0,41.0 123.3,41.9 126.7,42.1 130.0,40.8 133.3,39.3 136.7,36.3 140.0,31.6 143.3,30.2 146.7,30.5 150.0,34.8 153.3,35.5 156.7,36.5 160.0,37.9 163.3,39.8 166.7,40.9 170.0,40.4 173.3,39.2 176.7,38.2 180.0,34.7 183.3,28.0 186.7,23.5 190.0,15.7 193.3,9.8 196.7,7.9 200.0,6.0 200,46"/><polyline points="0.0,41.9 3.3,42.3 6.7,42.5 10.0,42.4 13.3,42.8 16.7,42.7 20.0,43.4 23.3,42.9 26.7,43.4 30.0,43.4 33.3,43.5 36.7,43.6 40.0,43.7 43.3,43.5 46.7,43.0 50.0,42.8 53.3,42.3 56.7,42.3 60.0,41.9 63.3,42.1 66.7,42.8 70.0,43.1 73.3,44.0 76.7,42.6 80.0,43.1 83.3,43.3 86.7,42.7 90.0,42.4 93.3,42.8 96.7,41.1 100.0,37.3 103.3,32.6 106.7,28.6 110.0,30.5 113.3,34.4 116.7,39.8 120.0,41.0 123.3,41.9 126.7,42.1 130.0,40.8 133.3,39.3 136.7,36.3 140.0,31.6 143.3,30.2 146.7,30.5 150.0,34.8 153.3,35.5 156.7,36.5 160.0,37.9 163.3,39.8 166.7,40.9 170.0,40.4 173.3,39.2 176.7,38.2 180.0,34.7 183.3,28.0 186.7,23.5 190.0,15.7 193.3,9.8 196.7,7.9 200.0,6.0"/></svg><span class="mc-d"><b>111 km</b> · 2340 m · 3 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">La Perico by TotalEnergies</span><span class="mc-s">Segovia</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,40.9 3.3,37.1 6.7,36.6 10.0,35.1 13.3,33.7 16.7,32.2 20.0,31.3 23.3,28.7 26.7,23.3 30.0,14.5 33.3,6.7 36.7,6.0 40.0,6.4 43.3,9.4 46.7,16.4 50.0,24.2 53.3,28.4 56.7,31.9 60.0,34.5 63.3,35.4 66.7,32.3 70.0,25.2 73.3,18.0 76.7,12.3 80.0,8.6 83.3,17.3 86.7,25.6 90.0,33.6 93.3,30.5 96.7,28.9 100.0,21.1 103.3,24.1 106.7,31.2 110.0,34.1 113.3,35.8 116.7,37.4 120.0,37.4 123.3,36.9 126.7,36.1 130.0,32.2 133.3,25.7 136.7,17.4 140.0,12.6 143.3,11.5 146.7,18.2 150.0,24.2 153.3,29.9 156.7,32.5 160.0,30.0 163.3,30.3 166.7,32.3 170.0,35.0 173.3,37.7 176.7,40.1 180.0,44.0 183.3,43.5 186.7,42.6 190.0,38.1 193.3,35.6 196.7,35.6 200.0,37.3 200,46"/><polyline points="0.0,40.9 3.3,37.1 6.7,36.6 10.0,35.1 13.3,33.7 16.7,32.2 20.0,31.3 23.3,28.7 26.7,23.3 30.0,14.5 33.3,6.7 36.7,6.0 40.0,6.4 43.3,9.4 46.7,16.4 50.0,24.2 53.3,28.4 56.7,31.9 60.0,34.5 63.3,35.4 66.7,32.3 70.0,25.2 73.3,18.0 76.7,12.3 80.0,8.6 83.3,17.3 86.7,25.6 90.0,33.6 93.3,30.5 96.7,28.9 100.0,21.1 103.3,24.1 106.7,31.2 110.0,34.1 113.3,35.8 116.7,37.4 120.0,37.4 123.3,36.9 126.7,36.1 130.0,32.2 133.3,25.7 136.7,17.4 140.0,12.6 143.3,11.5 146.7,18.2 150.0,24.2 153.3,29.9 156.7,32.5 160.0,30.0 163.3,30.3 166.7,32.3 170.0,35.0 173.3,37.7 176.7,40.1 180.0,44.0 183.3,43.5 186.7,42.6 190.0,38.1 193.3,35.6 196.7,35.6 200.0,37.3"/></svg><span class="mc-d"><b>164 km</b> · 3200 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Comunidad de Madrid 7 Picos</span><span class="mc-s">Buitrago de Lozoya (Madrid)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,43.4 3.3,43.3 6.7,43.1 10.0,41.4 13.3,42.4 16.7,39.3 20.0,35.6 23.3,24.5 26.7,35.6 30.0,34.4 33.3,27.1 36.7,22.3 40.0,26.6 43.3,23.5 46.7,25.3 50.0,29.4 53.3,34.4 56.7,27.7 60.0,18.3 63.3,15.3 66.7,16.8 70.0,26.1 73.3,33.4 76.7,38.9 80.0,39.6 83.3,43.2 86.7,40.9 90.0,37.2 93.3,40.1 96.7,36.7 100.0,35.0 103.3,42.0 106.7,37.0 110.0,36.5 113.3,34.4 116.7,36.7 120.0,33.5 123.3,26.6 126.7,15.9 130.0,6.0 133.3,9.4 136.7,17.4 140.0,17.8 143.3,27.9 146.7,34.6 150.0,30.4 153.3,25.9 156.7,24.3 160.0,27.0 163.3,21.6 166.7,27.3 170.0,35.3 173.3,36.0 176.7,25.9 180.0,36.1 183.3,39.9 186.7,41.5 190.0,42.2 193.3,43.5 196.7,43.1 200.0,44.0 200,46"/><polyline points="0.0,43.4 3.3,43.3 6.7,43.1 10.0,41.4 13.3,42.4 16.7,39.3 20.0,35.6 23.3,24.5 26.7,35.6 30.0,34.4 33.3,27.1 36.7,22.3 40.0,26.6 43.3,23.5 46.7,25.3 50.0,29.4 53.3,34.4 56.7,27.7 60.0,18.3 63.3,15.3 66.7,16.8 70.0,26.1 73.3,33.4 76.7,38.9 80.0,39.6 83.3,43.2 86.7,40.9 90.0,37.2 93.3,40.1 96.7,36.7 100.0,35.0 103.3,42.0 106.7,37.0 110.0,36.5 113.3,34.4 116.7,36.7 120.0,33.5 123.3,26.6 126.7,15.9 130.0,6.0 133.3,9.4 136.7,17.4 140.0,17.8 143.3,27.9 146.7,34.6 150.0,30.4 153.3,25.9 156.7,24.3 160.0,27.0 163.3,21.6 166.7,27.3 170.0,35.3 173.3,36.0 176.7,25.9 180.0,36.1 183.3,39.9 186.7,41.5 190.0,42.2 193.3,43.5 196.7,43.1 200.0,44.0"/></svg><span class="mc-d"><b>145 km</b> · 2900 m · 6 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">La Indurain</span><span class="mc-s">Villava (Navarra)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,32.9 3.3,31.6 6.7,30.0 10.0,27.5 13.3,26.8 16.7,28.6 20.0,30.0 23.3,30.5 26.7,29.1 30.0,23.1 33.3,24.0 36.7,20.5 40.0,23.5 43.3,17.8 46.7,24.0 50.0,23.3 53.3,20.9 56.7,14.6 60.0,9.4 63.3,6.0 66.7,8.6 70.0,7.5 73.3,13.3 76.7,14.7 80.0,19.2 83.3,14.5 86.7,18.2 90.0,26.8 93.3,25.2 96.7,19.6 100.0,9.2 103.3,14.7 106.7,21.1 110.0,26.3 113.3,22.3 116.7,21.1 120.0,12.7 123.3,9.4 126.7,17.6 130.0,28.1 133.3,38.9 136.7,36.6 140.0,37.4 143.3,43.7 146.7,44.0 150.0,33.8 153.3,24.4 156.7,16.7 160.0,7.2 163.3,9.9 166.7,16.4 170.0,20.9 173.3,20.9 176.7,24.6 180.0,26.8 183.3,27.9 186.7,29.1 190.0,30.0 193.3,30.8 196.7,32.4 200.0,33.1 200,46"/><polyline points="0.0,32.9 3.3,31.6 6.7,30.0 10.0,27.5 13.3,26.8 16.7,28.6 20.0,30.0 23.3,30.5 26.7,29.1 30.0,23.1 33.3,24.0 36.7,20.5 40.0,23.5 43.3,17.8 46.7,24.0 50.0,23.3 53.3,20.9 56.7,14.6 60.0,9.4 63.3,6.0 66.7,8.6 70.0,7.5 73.3,13.3 76.7,14.7 80.0,19.2 83.3,14.5 86.7,18.2 90.0,26.8 93.3,25.2 96.7,19.6 100.0,9.2 103.3,14.7 106.7,21.1 110.0,26.3 113.3,22.3 116.7,21.1 120.0,12.7 123.3,9.4 126.7,17.6 130.0,28.1 133.3,38.9 136.7,36.6 140.0,37.4 143.3,43.7 146.7,44.0 150.0,33.8 153.3,24.4 156.7,16.7 160.0,7.2 163.3,9.9 166.7,16.4 170.0,20.9 173.3,20.9 176.7,24.6 180.0,26.8 183.3,27.9 186.7,29.1 190.0,30.0 193.3,30.8 196.7,32.4 200.0,33.1"/></svg><span class="mc-d"><b>180 km</b> · 3100 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">La Purito Andorra</span><span class="mc-s">Sant Julià de Lòria (Andorra)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,44.0 3.3,39.4 6.7,32.4 10.0,26.4 13.3,21.5 16.7,17.4 20.0,13.8 23.3,11.2 26.7,14.1 30.0,17.0 33.3,21.6 36.7,26.1 40.0,31.4 43.3,36.7 46.7,43.8 50.0,40.4 53.3,36.4 56.7,30.7 60.0,24.2 63.3,19.0 66.7,11.9 70.0,10.1 73.3,16.3 76.7,22.7 80.0,29.8 83.3,36.1 86.7,41.1 90.0,42.2 93.3,40.7 96.7,38.2 100.0,32.7 103.3,28.3 106.7,31.9 110.0,27.6 113.3,22.0 116.7,17.6 120.0,17.6 123.3,18.0 126.7,24.6 130.0,30.2 133.3,28.8 136.7,21.2 140.0,16.0 143.3,12.1 146.7,15.2 150.0,20.3 153.3,26.3 156.7,29.6 160.0,29.1 163.3,24.1 166.7,18.4 170.0,13.4 173.3,8.5 176.7,6.0 180.0,6.3 183.3,9.9 186.7,13.7 190.0,19.0 193.3,22.9 196.7,25.9 200.0,30.1 200,46"/><polyline points="0.0,44.0 3.3,39.4 6.7,32.4 10.0,26.4 13.3,21.5 16.7,17.4 20.0,13.8 23.3,11.2 26.7,14.1 30.0,17.0 33.3,21.6 36.7,26.1 40.0,31.4 43.3,36.7 46.7,43.8 50.0,40.4 53.3,36.4 56.7,30.7 60.0,24.2 63.3,19.0 66.7,11.9 70.0,10.1 73.3,16.3 76.7,22.7 80.0,29.8 83.3,36.1 86.7,41.1 90.0,42.2 93.3,40.7 96.7,38.2 100.0,32.7 103.3,28.3 106.7,31.9 110.0,27.6 113.3,22.0 116.7,17.6 120.0,17.6 123.3,18.0 126.7,24.6 130.0,30.2 133.3,28.8 136.7,21.2 140.0,16.0 143.3,12.1 146.7,15.2 150.0,20.3 153.3,26.3 156.7,29.6 160.0,29.1 163.3,24.1 166.7,18.4 170.0,13.4 173.3,8.5 176.7,6.0 180.0,6.3 183.3,9.9 186.7,13.7 190.0,19.0 193.3,22.9 196.7,25.9 200.0,30.1"/></svg><span class="mc-d"><b>115 km</b> · 4800 m · 6 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Larra-Larrau</span><span class="mc-s">Isaba (Navarra)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,28.0 3.3,27.2 6.7,26.3 10.0,23.4 13.3,17.9 16.7,13.5 20.0,9.5 23.3,9.1 26.7,6.2 30.0,6.0 33.3,9.7 36.7,13.6 40.0,17.7 43.3,23.4 46.7,29.7 50.0,36.2 53.3,39.5 56.7,41.2 60.0,42.3 63.3,43.4 66.7,43.9 70.0,43.6 73.3,43.1 76.7,41.9 80.0,40.4 83.3,35.7 86.7,29.1 90.0,22.8 93.3,16.6 96.7,13.0 100.0,16.2 103.3,20.3 106.7,26.1 110.0,29.8 113.3,35.3 116.7,38.0 120.0,39.9 123.3,42.1 126.7,42.8 130.0,44.0 133.3,43.1 136.7,41.5 140.0,35.2 143.3,30.5 146.7,23.3 150.0,15.5 153.3,14.6 156.7,9.8 160.0,12.4 163.3,16.9 166.7,21.8 170.0,25.8 173.3,26.0 176.7,23.1 180.0,26.6 183.3,28.3 186.7,29.2 190.0,30.3 193.3,30.5 196.7,29.4 200.0,28.2 200,46"/><polyline points="0.0,28.0 3.3,27.2 6.7,26.3 10.0,23.4 13.3,17.9 16.7,13.5 20.0,9.5 23.3,9.1 26.7,6.2 30.0,6.0 33.3,9.7 36.7,13.6 40.0,17.7 43.3,23.4 46.7,29.7 50.0,36.2 53.3,39.5 56.7,41.2 60.0,42.3 63.3,43.4 66.7,43.9 70.0,43.6 73.3,43.1 76.7,41.9 80.0,40.4 83.3,35.7 86.7,29.1 90.0,22.8 93.3,16.6 96.7,13.0 100.0,16.2 103.3,20.3 106.7,26.1 110.0,29.8 113.3,35.3 116.7,38.0 120.0,39.9 123.3,42.1 126.7,42.8 130.0,44.0 133.3,43.1 136.7,41.5 140.0,35.2 143.3,30.5 146.7,23.3 150.0,15.5 153.3,14.6 156.7,9.8 160.0,12.4 163.3,16.9 166.7,21.8 170.0,25.8 173.3,26.0 176.7,23.1 180.0,26.6 183.3,28.3 186.7,29.2 190.0,30.3 193.3,30.5 196.7,29.4 200.0,28.2"/></svg><span class="mc-d"><b>146 km</b> · 3600 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Mussara Salou Costa Daurada</span><span class="mc-s">Salou (Tarragona)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,43.7 3.3,43.0 6.7,42.1 10.0,42.0 13.3,41.4 16.7,39.6 20.0,39.1 23.3,39.8 26.7,37.3 30.0,35.4 33.3,32.7 36.7,31.9 40.0,24.2 43.3,18.6 46.7,21.2 50.0,27.6 53.3,30.1 56.7,29.7 60.0,25.7 63.3,30.7 66.7,28.1 70.0,32.3 73.3,33.0 76.7,32.6 80.0,27.3 83.3,29.9 86.7,27.5 90.0,26.9 93.3,25.8 96.7,24.5 100.0,20.7 103.3,15.5 106.7,10.9 110.0,6.4 113.3,7.3 116.7,8.8 120.0,13.7 123.3,10.9 126.7,6.0 130.0,14.1 133.3,18.3 136.7,20.8 140.0,24.3 143.3,24.1 146.7,20.6 150.0,28.9 153.3,24.9 156.7,17.5 160.0,20.4 163.3,28.3 166.7,32.2 170.0,33.9 173.3,36.2 176.7,38.7 180.0,39.6 183.3,39.2 186.7,40.7 190.0,42.3 193.3,42.2 196.7,43.4 200.0,44.0 200,46"/><polyline points="0.0,43.7 3.3,43.0 6.7,42.1 10.0,42.0 13.3,41.4 16.7,39.6 20.0,39.1 23.3,39.8 26.7,37.3 30.0,35.4 33.3,32.7 36.7,31.9 40.0,24.2 43.3,18.6 46.7,21.2 50.0,27.6 53.3,30.1 56.7,29.7 60.0,25.7 63.3,30.7 66.7,28.1 70.0,32.3 73.3,33.0 76.7,32.6 80.0,27.3 83.3,29.9 86.7,27.5 90.0,26.9 93.3,25.8 96.7,24.5 100.0,20.7 103.3,15.5 106.7,10.9 110.0,6.4 113.3,7.3 116.7,8.8 120.0,13.7 123.3,10.9 126.7,6.0 130.0,14.1 133.3,18.3 136.7,20.8 140.0,24.3 143.3,24.1 146.7,20.6 150.0,28.9 153.3,24.9 156.7,17.5 160.0,20.4 163.3,28.3 166.7,32.2 170.0,33.9 173.3,36.2 176.7,38.7 180.0,39.6 183.3,39.2 186.7,40.7 190.0,42.3 193.3,42.2 196.7,43.4 200.0,44.0"/></svg><span class="mc-d"><b>182 km</b> · 3200 m · 5 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Sierra Nevada Límite Gran Fondo</span><span class="mc-s">Cenes de la Vega (Granada)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,44.0 3.3,43.2 6.7,42.4 10.0,41.9 13.3,41.2 16.7,38.2 20.0,36.5 23.3,35.4 26.7,34.8 30.0,33.2 33.3,32.0 36.7,30.4 40.0,31.2 43.3,32.1 46.7,34.7 50.0,36.6 53.3,37.5 56.7,37.5 60.0,35.9 63.3,37.6 66.7,37.6 70.0,40.5 73.3,40.1 76.7,37.8 80.0,38.2 83.3,36.8 86.7,36.3 90.0,36.5 93.3,35.5 96.7,37.6 100.0,36.7 103.3,35.1 106.7,32.7 110.0,31.6 113.3,30.9 116.7,32.3 120.0,33.8 123.3,35.4 126.7,35.7 130.0,36.5 133.3,38.3 136.7,41.3 140.0,42.0 143.3,42.5 146.7,42.9 150.0,41.2 153.3,38.3 156.7,36.6 160.0,35.6 163.3,34.6 166.7,35.9 170.0,32.1 173.3,27.3 176.7,23.7 180.0,20.5 183.3,17.1 186.7,13.6 190.0,10.1 193.3,8.5 196.7,6.0 200.0,8.4 200,46"/><polyline points="0.0,44.0 3.3,43.2 6.7,42.4 10.0,41.9 13.3,41.2 16.7,38.2 20.0,36.5 23.3,35.4 26.7,34.8 30.0,33.2 33.3,32.0 36.7,30.4 40.0,31.2 43.3,32.1 46.7,34.7 50.0,36.6 53.3,37.5 56.7,37.5 60.0,35.9 63.3,37.6 66.7,37.6 70.0,40.5 73.3,40.1 76.7,37.8 80.0,38.2 83.3,36.8 86.7,36.3 90.0,36.5 93.3,35.5 96.7,37.6 100.0,36.7 103.3,35.1 106.7,32.7 110.0,31.6 113.3,30.9 116.7,32.3 120.0,33.8 123.3,35.4 126.7,35.7 130.0,36.5 133.3,38.3 136.7,41.3 140.0,42.0 143.3,42.5 146.7,42.9 150.0,41.2 153.3,38.3 156.7,36.6 160.0,35.6 163.3,34.6 166.7,35.9 170.0,32.1 173.3,27.3 176.7,23.7 180.0,20.5 183.3,17.1 186.7,13.6 190.0,10.1 193.3,8.5 196.7,6.0 200.0,8.4"/></svg><span class="mc-d"><b>145 km</b> · 3900 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Aitana Tour</span><span class="mc-s">Callosa d'en Sarrià (Alicante)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,41.7 3.3,44.0 6.7,40.5 10.0,39.3 13.3,42.3 16.7,43.6 20.0,36.0 23.3,38.2 26.7,40.2 30.0,39.3 33.3,39.2 36.7,35.0 40.0,30.6 43.3,25.8 46.7,19.9 50.0,12.6 53.3,6.0 56.7,13.0 60.0,18.5 63.3,20.0 66.7,20.8 70.0,19.2 73.3,24.7 76.7,26.8 80.0,25.7 83.3,20.0 86.7,16.3 90.0,9.9 93.3,14.0 96.7,18.3 100.0,23.8 103.3,23.8 106.7,25.7 110.0,30.5 113.3,34.9 116.7,39.3 120.0,39.5 123.3,43.2 126.7,41.9 130.0,37.0 133.3,30.1 136.7,23.5 140.0,21.1 143.3,17.0 146.7,18.1 150.0,26.7 153.3,27.8 156.7,32.1 160.0,33.9 163.3,36.5 166.7,37.0 170.0,36.7 173.3,31.3 176.7,23.3 180.0,27.6 183.3,28.3 186.7,26.6 190.0,33.5 193.3,39.9 196.7,41.8 200.0,41.6 200,46"/><polyline points="0.0,41.7 3.3,44.0 6.7,40.5 10.0,39.3 13.3,42.3 16.7,43.6 20.0,36.0 23.3,38.2 26.7,40.2 30.0,39.3 33.3,39.2 36.7,35.0 40.0,30.6 43.3,25.8 46.7,19.9 50.0,12.6 53.3,6.0 56.7,13.0 60.0,18.5 63.3,20.0 66.7,20.8 70.0,19.2 73.3,24.7 76.7,26.8 80.0,25.7 83.3,20.0 86.7,16.3 90.0,9.9 93.3,14.0 96.7,18.3 100.0,23.8 103.3,23.8 106.7,25.7 110.0,30.5 113.3,34.9 116.7,39.3 120.0,39.5 123.3,43.2 126.7,41.9 130.0,37.0 133.3,30.1 136.7,23.5 140.0,21.1 143.3,17.0 146.7,18.1 150.0,26.7 153.3,27.8 156.7,32.1 160.0,33.9 163.3,36.5 166.7,37.0 170.0,36.7 173.3,31.3 176.7,23.3 180.0,27.6 183.3,28.3 186.7,26.6 190.0,33.5 193.3,39.9 196.7,41.8 200.0,41.6"/></svg><span class="mc-d"><b>165 km</b> · 3100 m · 5 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Alpinum TotalEnergies</span><span class="mc-s">Alp (Girona)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,40.5 3.3,40.9 6.7,41.6 10.0,44.0 13.3,43.2 16.7,41.4 20.0,41.4 23.3,40.6 26.7,40.5 30.0,39.7 33.3,37.7 36.7,33.7 40.0,28.4 43.3,25.2 46.7,21.8 50.0,18.1 53.3,22.0 56.7,25.5 60.0,22.6 63.3,18.9 66.7,20.9 70.0,26.0 73.3,32.6 76.7,38.7 80.0,43.4 83.3,40.8 86.7,36.6 90.0,32.2 93.3,25.8 96.7,24.7 100.0,27.8 103.3,25.6 106.7,22.6 110.0,21.6 113.3,22.0 116.7,24.4 120.0,23.9 123.3,24.4 126.7,25.7 130.0,24.5 133.3,29.5 136.7,36.1 140.0,36.5 143.3,34.8 146.7,32.4 150.0,24.9 153.3,16.6 156.7,10.8 160.0,6.0 163.3,12.6 166.7,19.0 170.0,19.4 173.3,25.7 176.7,31.2 180.0,36.3 183.3,39.3 186.7,40.0 190.0,40.6 193.3,42.1 196.7,42.6 200.0,40.8 200,46"/><polyline points="0.0,40.5 3.3,40.9 6.7,41.6 10.0,44.0 13.3,43.2 16.7,41.4 20.0,41.4 23.3,40.6 26.7,40.5 30.0,39.7 33.3,37.7 36.7,33.7 40.0,28.4 43.3,25.2 46.7,21.8 50.0,18.1 53.3,22.0 56.7,25.5 60.0,22.6 63.3,18.9 66.7,20.9 70.0,26.0 73.3,32.6 76.7,38.7 80.0,43.4 83.3,40.8 86.7,36.6 90.0,32.2 93.3,25.8 96.7,24.7 100.0,27.8 103.3,25.6 106.7,22.6 110.0,21.6 113.3,22.0 116.7,24.4 120.0,23.9 123.3,24.4 126.7,25.7 130.0,24.5 133.3,29.5 136.7,36.1 140.0,36.5 143.3,34.8 146.7,32.4 150.0,24.9 153.3,16.6 156.7,10.8 160.0,6.0 163.3,12.6 166.7,19.0 170.0,19.4 173.3,25.7 176.7,31.2 180.0,36.3 183.3,39.3 186.7,40.0 190.0,40.6 193.3,42.1 196.7,42.6 200.0,40.8"/></svg><span class="mc-d"><b>185 km</b> · 3800 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Desafío 10 Picos Sierra de Espadán</span><span class="mc-s">Onda (Castellón)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,44.0 3.3,42.7 6.7,41.1 10.0,38.0 13.3,34.6 16.7,30.2 20.0,26.6 23.3,25.8 26.7,30.4 30.0,35.0 33.3,30.6 36.7,23.2 40.0,21.3 43.3,26.7 46.7,32.0 50.0,35.7 53.3,37.7 56.7,38.1 60.0,38.8 63.3,40.4 66.7,39.2 70.0,37.3 73.3,33.8 76.7,31.3 80.0,23.6 83.3,17.3 86.7,16.4 90.0,22.3 93.3,25.5 96.7,29.0 100.0,25.3 103.3,19.1 106.7,22.1 110.0,27.6 113.3,28.5 116.7,20.7 120.0,23.1 123.3,19.8 126.7,14.5 130.0,16.5 133.3,20.2 136.7,23.2 140.0,13.1 143.3,9.0 146.7,10.1 150.0,14.1 153.3,6.0 156.7,6.5 160.0,15.4 163.3,15.8 166.7,16.2 170.0,24.4 173.3,30.8 176.7,33.6 180.0,31.5 183.3,26.6 186.7,32.3 190.0,38.1 193.3,40.6 196.7,42.3 200.0,42.8 200,46"/><polyline points="0.0,44.0 3.3,42.7 6.7,41.1 10.0,38.0 13.3,34.6 16.7,30.2 20.0,26.6 23.3,25.8 26.7,30.4 30.0,35.0 33.3,30.6 36.7,23.2 40.0,21.3 43.3,26.7 46.7,32.0 50.0,35.7 53.3,37.7 56.7,38.1 60.0,38.8 63.3,40.4 66.7,39.2 70.0,37.3 73.3,33.8 76.7,31.3 80.0,23.6 83.3,17.3 86.7,16.4 90.0,22.3 93.3,25.5 96.7,29.0 100.0,25.3 103.3,19.1 106.7,22.1 110.0,27.6 113.3,28.5 116.7,20.7 120.0,23.1 123.3,19.8 126.7,14.5 130.0,16.5 133.3,20.2 136.7,23.2 140.0,13.1 143.3,9.0 146.7,10.1 150.0,14.1 153.3,6.0 156.7,6.5 160.0,15.4 163.3,15.8 166.7,16.2 170.0,24.4 173.3,30.8 176.7,33.6 180.0,31.5 183.3,26.6 186.7,32.3 190.0,38.1 193.3,40.6 196.7,42.3 200.0,42.8"/></svg><span class="mc-d"><b>134 km</b> · 3100 m · 8 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Desafío Maestrat</span><span class="mc-s">Benicarló (Castellón)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,39.2 3.3,39.5 6.7,38.0 10.0,37.9 13.3,37.7 16.7,38.1 20.0,39.5 23.3,40.6 26.7,39.7 30.0,35.3 33.3,31.2 36.7,32.3 40.0,29.5 43.3,27.6 46.7,24.8 50.0,23.3 53.3,22.9 56.7,25.8 60.0,25.8 63.3,26.8 66.7,25.2 70.0,19.1 73.3,17.5 76.7,9.9 80.0,14.8 83.3,13.2 86.7,17.9 90.0,22.8 93.3,21.2 96.7,17.4 100.0,9.0 103.3,7.7 106.7,11.7 110.0,13.6 113.3,14.7 116.7,15.5 120.0,14.0 123.3,12.5 126.7,11.7 130.0,12.1 133.3,6.0 136.7,7.8 140.0,14.9 143.3,22.2 146.7,24.3 150.0,28.5 153.3,27.8 156.7,27.3 160.0,31.2 163.3,26.0 166.7,29.9 170.0,32.6 173.3,36.9 176.7,39.4 180.0,41.5 183.3,42.5 186.7,41.2 190.0,40.3 193.3,43.3 196.7,44.0 200.0,41.0 200,46"/><polyline points="0.0,39.2 3.3,39.5 6.7,38.0 10.0,37.9 13.3,37.7 16.7,38.1 20.0,39.5 23.3,40.6 26.7,39.7 30.0,35.3 33.3,31.2 36.7,32.3 40.0,29.5 43.3,27.6 46.7,24.8 50.0,23.3 53.3,22.9 56.7,25.8 60.0,25.8 63.3,26.8 66.7,25.2 70.0,19.1 73.3,17.5 76.7,9.9 80.0,14.8 83.3,13.2 86.7,17.9 90.0,22.8 93.3,21.2 96.7,17.4 100.0,9.0 103.3,7.7 106.7,11.7 110.0,13.6 113.3,14.7 116.7,15.5 120.0,14.0 123.3,12.5 126.7,11.7 130.0,12.1 133.3,6.0 136.7,7.8 140.0,14.9 143.3,22.2 146.7,24.3 150.0,28.5 153.3,27.8 156.7,27.3 160.0,31.2 163.3,26.0 166.7,29.9 170.0,32.6 173.3,36.9 176.7,39.4 180.0,41.5 183.3,42.5 186.7,41.2 190.0,40.3 193.3,43.3 196.7,44.0 200.0,41.0"/></svg><span class="mc-d"><b>192 km</b> · 3200 m · 8 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Gran Fondo Alberto Contador</span><span class="mc-s">Oliva (Valencia)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,44.0 3.3,44.0 6.7,44.0 10.0,44.0 13.3,43.7 16.7,42.9 20.0,42.1 23.3,40.7 26.7,40.0 30.0,39.4 33.3,38.3 36.7,35.2 40.0,31.4 43.3,30.5 46.7,27.1 50.0,20.6 53.3,13.0 56.7,17.4 60.0,16.8 63.3,15.6 66.7,9.4 70.0,8.8 73.3,6.0 76.7,7.4 80.0,14.4 83.3,15.1 86.7,11.2 90.0,12.0 93.3,8.0 96.7,6.6 100.0,9.0 103.3,13.0 106.7,17.0 110.0,16.1 113.3,13.2 116.7,13.6 120.0,16.2 123.3,15.9 126.7,20.0 130.0,20.4 133.3,19.3 136.7,14.0 140.0,14.8 143.3,12.3 146.7,12.3 150.0,12.7 153.3,15.6 156.7,18.8 160.0,24.9 163.3,22.0 166.7,18.9 170.0,25.6 173.3,31.0 176.7,38.9 180.0,39.9 183.3,42.8 186.7,43.9 190.0,43.0 193.3,43.7 196.7,44.0 200.0,44.0 200,46"/><polyline points="0.0,44.0 3.3,44.0 6.7,44.0 10.0,44.0 13.3,43.7 16.7,42.9 20.0,42.1 23.3,40.7 26.7,40.0 30.0,39.4 33.3,38.3 36.7,35.2 40.0,31.4 43.3,30.5 46.7,27.1 50.0,20.6 53.3,13.0 56.7,17.4 60.0,16.8 63.3,15.6 66.7,9.4 70.0,8.8 73.3,6.0 76.7,7.4 80.0,14.4 83.3,15.1 86.7,11.2 90.0,12.0 93.3,8.0 96.7,6.6 100.0,9.0 103.3,13.0 106.7,17.0 110.0,16.1 113.3,13.2 116.7,13.6 120.0,16.2 123.3,15.9 126.7,20.0 130.0,20.4 133.3,19.3 136.7,14.0 140.0,14.8 143.3,12.3 146.7,12.3 150.0,12.7 153.3,15.6 156.7,18.8 160.0,24.9 163.3,22.0 166.7,18.9 170.0,25.6 173.3,31.0 176.7,38.9 180.0,39.9 183.3,42.8 186.7,43.9 190.0,43.0 193.3,43.7 196.7,44.0 200.0,44.0"/></svg><span class="mc-d"><b>147 km</b> · 2500 m · 5 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Gran Fondo Jaén Paraíso Interior</span><span class="mc-s">Úbeda (Jaén)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,9.3 3.3,7.8 6.7,11.3 10.0,10.2 13.3,10.2 16.7,6.4 20.0,6.0 23.3,9.1 26.7,10.6 30.0,8.3 33.3,14.1 36.7,20.3 40.0,18.8 43.3,11.7 46.7,12.2 50.0,13.2 53.3,15.4 56.7,11.2 60.0,16.8 63.3,25.9 66.7,34.3 70.0,41.9 73.3,41.2 76.7,42.2 80.0,42.1 83.3,42.2 86.7,42.1 90.0,43.7 93.3,44.0 96.7,43.6 100.0,43.8 103.3,43.7 106.7,42.9 110.0,42.9 113.3,41.9 116.7,41.7 120.0,40.9 123.3,41.8 126.7,41.4 130.0,41.8 133.3,42.0 136.7,42.7 140.0,42.1 143.3,38.5 146.7,32.4 150.0,27.4 153.3,24.6 156.7,22.1 160.0,17.0 163.3,13.6 166.7,11.7 170.0,12.7 173.3,13.4 176.7,10.9 180.0,17.0 183.3,26.4 186.7,27.5 190.0,20.7 193.3,22.1 196.7,18.4 200.0,9.8 200,46"/><polyline points="0.0,9.3 3.3,7.8 6.7,11.3 10.0,10.2 13.3,10.2 16.7,6.4 20.0,6.0 23.3,9.1 26.7,10.6 30.0,8.3 33.3,14.1 36.7,20.3 40.0,18.8 43.3,11.7 46.7,12.2 50.0,13.2 53.3,15.4 56.7,11.2 60.0,16.8 63.3,25.9 66.7,34.3 70.0,41.9 73.3,41.2 76.7,42.2 80.0,42.1 83.3,42.2 86.7,42.1 90.0,43.7 93.3,44.0 96.7,43.6 100.0,43.8 103.3,43.7 106.7,42.9 110.0,42.9 113.3,41.9 116.7,41.7 120.0,40.9 123.3,41.8 126.7,41.4 130.0,41.8 133.3,42.0 136.7,42.7 140.0,42.1 143.3,38.5 146.7,32.4 150.0,27.4 153.3,24.6 156.7,22.1 160.0,17.0 163.3,13.6 166.7,11.7 170.0,12.7 173.3,13.4 176.7,10.9 180.0,17.0 183.3,26.4 186.7,27.5 190.0,20.7 193.3,22.1 196.7,18.4 200.0,9.8"/></svg><span class="mc-d"><b>111 km</b> · 2500 m · 3 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Gran Fondo Pico de las Nieves</span><span class="mc-s">Arucas (Gran Canaria)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,39.7 3.3,40.3 6.7,40.0 10.0,38.4 13.3,39.5 16.7,38.6 20.0,41.1 23.3,43.2 26.7,44.0 30.0,42.8 33.3,40.9 36.7,40.0 40.0,41.0 43.3,38.8 46.7,36.9 50.0,34.7 53.3,32.2 56.7,29.7 60.0,28.6 63.3,27.0 66.7,25.2 70.0,24.8 73.3,24.9 76.7,26.7 80.0,27.4 83.3,26.9 86.7,25.5 90.0,23.1 93.3,21.2 96.7,19.8 100.0,17.3 103.3,14.8 106.7,14.0 110.0,12.7 113.3,12.8 116.7,12.5 120.0,13.8 123.3,16.5 126.7,19.5 130.0,19.9 133.3,18.9 136.7,15.5 140.0,12.2 143.3,8.9 146.7,6.0 150.0,8.0 153.3,10.2 156.7,13.3 160.0,13.6 163.3,16.0 166.7,16.3 170.0,18.3 173.3,21.3 176.7,23.6 180.0,26.1 183.3,27.9 186.7,29.0 190.0,32.0 193.3,34.6 196.7,38.0 200.0,40.0 200,46"/><polyline points="0.0,39.7 3.3,40.3 6.7,40.0 10.0,38.4 13.3,39.5 16.7,38.6 20.0,41.1 23.3,43.2 26.7,44.0 30.0,42.8 33.3,40.9 36.7,40.0 40.0,41.0 43.3,38.8 46.7,36.9 50.0,34.7 53.3,32.2 56.7,29.7 60.0,28.6 63.3,27.0 66.7,25.2 70.0,24.8 73.3,24.9 76.7,26.7 80.0,27.4 83.3,26.9 86.7,25.5 90.0,23.1 93.3,21.2 96.7,19.8 100.0,17.3 103.3,14.8 106.7,14.0 110.0,12.7 113.3,12.8 116.7,12.5 120.0,13.8 123.3,16.5 126.7,19.5 130.0,19.9 133.3,18.9 136.7,15.5 140.0,12.2 143.3,8.9 146.7,6.0 150.0,8.0 153.3,10.2 156.7,13.3 160.0,13.6 163.3,16.0 166.7,16.3 170.0,18.3 173.3,21.3 176.7,23.6 180.0,26.1 183.3,27.9 186.7,29.0 190.0,32.0 193.3,34.6 196.7,38.0 200.0,40.0"/></svg><span class="mc-d"><b>125 km</b> · 3500 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Gran Fondo Pirineus</span><span class="mc-s">Camprodon (Girona)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,30.4 3.3,31.1 6.7,31.8 10.0,32.5 13.3,33.0 16.7,33.5 20.0,33.9 23.3,32.9 26.7,30.2 30.0,28.9 33.3,29.2 36.7,31.3 40.0,34.8 43.3,37.1 46.7,39.6 50.0,41.4 53.3,42.4 56.7,42.8 60.0,42.4 63.3,41.5 66.7,39.1 70.0,36.6 73.3,34.4 76.7,32.1 80.0,31.6 83.3,33.5 86.7,35.3 90.0,36.8 93.3,38.0 96.7,39.5 100.0,42.4 103.3,43.4 106.7,44.0 110.0,43.4 113.3,41.1 116.7,40.5 120.0,41.3 123.3,36.7 126.7,33.8 130.0,33.6 133.3,35.2 136.7,37.7 140.0,39.6 143.3,38.8 146.7,35.9 150.0,33.1 153.3,30.2 156.7,28.5 160.0,28.1 163.3,29.7 166.7,30.4 170.0,30.4 173.3,29.4 176.7,28.1 180.0,26.5 183.3,24.4 186.7,22.1 190.0,17.4 193.3,13.1 196.7,9.8 200.0,6.0 200,46"/><polyline points="0.0,30.4 3.3,31.1 6.7,31.8 10.0,32.5 13.3,33.0 16.7,33.5 20.0,33.9 23.3,32.9 26.7,30.2 30.0,28.9 33.3,29.2 36.7,31.3 40.0,34.8 43.3,37.1 46.7,39.6 50.0,41.4 53.3,42.4 56.7,42.8 60.0,42.4 63.3,41.5 66.7,39.1 70.0,36.6 73.3,34.4 76.7,32.1 80.0,31.6 83.3,33.5 86.7,35.3 90.0,36.8 93.3,38.0 96.7,39.5 100.0,42.4 103.3,43.4 106.7,44.0 110.0,43.4 113.3,41.1 116.7,40.5 120.0,41.3 123.3,36.7 126.7,33.8 130.0,33.6 133.3,35.2 136.7,37.7 140.0,39.6 143.3,38.8 146.7,35.9 150.0,33.1 153.3,30.2 156.7,28.5 160.0,28.1 163.3,29.7 166.7,30.4 170.0,30.4 173.3,29.4 176.7,28.1 180.0,26.5 183.3,24.4 186.7,22.1 190.0,17.4 193.3,13.1 196.7,9.8 200.0,6.0"/></svg><span class="mc-d"><b>144 km</b> · 3300 m · 6 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Gran Fondo Sierra de Albacete</span><span class="mc-s">Riópar (Albacete)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,20.0 3.3,22.4 6.7,23.8 10.0,22.7 13.3,19.9 16.7,12.2 20.0,16.6 23.3,22.0 26.7,25.7 30.0,19.0 33.3,14.8 36.7,12.0 40.0,13.8 43.3,16.5 46.7,18.1 50.0,19.4 53.3,27.3 56.7,36.1 60.0,39.8 63.3,35.5 66.7,27.6 70.0,25.1 73.3,20.2 76.7,15.0 80.0,16.6 83.3,20.0 86.7,21.2 90.0,21.6 93.3,25.8 96.7,27.4 100.0,29.7 103.3,29.8 106.7,36.9 110.0,44.0 113.3,33.6 116.7,35.1 120.0,33.2 123.3,30.2 126.7,34.4 130.0,32.9 133.3,29.3 136.7,26.2 140.0,18.3 143.3,19.1 146.7,15.7 150.0,10.5 153.3,15.3 156.7,16.6 160.0,21.4 163.3,28.0 166.7,23.0 170.0,12.0 173.3,15.6 176.7,12.8 180.0,9.5 183.3,9.6 186.7,15.3 190.0,6.0 193.3,18.5 196.7,22.2 200.0,19.9 200,46"/><polyline points="0.0,20.0 3.3,22.4 6.7,23.8 10.0,22.7 13.3,19.9 16.7,12.2 20.0,16.6 23.3,22.0 26.7,25.7 30.0,19.0 33.3,14.8 36.7,12.0 40.0,13.8 43.3,16.5 46.7,18.1 50.0,19.4 53.3,27.3 56.7,36.1 60.0,39.8 63.3,35.5 66.7,27.6 70.0,25.1 73.3,20.2 76.7,15.0 80.0,16.6 83.3,20.0 86.7,21.2 90.0,21.6 93.3,25.8 96.7,27.4 100.0,29.7 103.3,29.8 106.7,36.9 110.0,44.0 113.3,33.6 116.7,35.1 120.0,33.2 123.3,30.2 126.7,34.4 130.0,32.9 133.3,29.3 136.7,26.2 140.0,18.3 143.3,19.1 146.7,15.7 150.0,10.5 153.3,15.3 156.7,16.6 160.0,21.4 163.3,28.0 166.7,23.0 170.0,12.0 173.3,15.6 176.7,12.8 180.0,9.5 183.3,9.6 186.7,15.3 190.0,6.0 193.3,18.5 196.7,22.2 200.0,19.9"/></svg><span class="mc-d"><b>165 km</b> · 3000 m · 8 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Gran Fondo Valencia</span><span class="mc-s">Valencia</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,44.0 3.3,43.7 6.7,43.8 10.0,43.8 13.3,43.8 16.7,43.4 20.0,42.7 23.3,40.6 26.7,38.8 30.0,36.2 33.3,34.0 36.7,37.0 40.0,38.1 43.3,36.0 46.7,32.9 50.0,30.4 53.3,27.3 56.7,24.4 60.0,16.1 63.3,23.6 66.7,30.8 70.0,33.2 73.3,34.1 76.7,37.9 80.0,36.0 83.3,30.9 86.7,14.1 90.0,12.0 93.3,14.9 96.7,20.7 100.0,30.3 103.3,32.7 106.7,29.1 110.0,29.0 113.3,29.7 116.7,27.7 120.0,26.9 123.3,25.4 126.7,22.7 130.0,17.0 133.3,9.8 136.7,6.0 140.0,10.9 143.3,15.9 146.7,20.3 150.0,25.0 153.3,27.7 156.7,31.7 160.0,33.3 163.3,35.0 166.7,37.5 170.0,38.1 173.3,39.5 176.7,39.4 180.0,41.3 183.3,41.8 186.7,42.8 190.0,43.2 193.3,43.4 196.7,43.6 200.0,43.8 200,46"/><polyline points="0.0,44.0 3.3,43.7 6.7,43.8 10.0,43.8 13.3,43.8 16.7,43.4 20.0,42.7 23.3,40.6 26.7,38.8 30.0,36.2 33.3,34.0 36.7,37.0 40.0,38.1 43.3,36.0 46.7,32.9 50.0,30.4 53.3,27.3 56.7,24.4 60.0,16.1 63.3,23.6 66.7,30.8 70.0,33.2 73.3,34.1 76.7,37.9 80.0,36.0 83.3,30.9 86.7,14.1 90.0,12.0 93.3,14.9 96.7,20.7 100.0,30.3 103.3,32.7 106.7,29.1 110.0,29.0 113.3,29.7 116.7,27.7 120.0,26.9 123.3,25.4 126.7,22.7 130.0,17.0 133.3,9.8 136.7,6.0 140.0,10.9 143.3,15.9 146.7,20.3 150.0,25.0 153.3,27.7 156.7,31.7 160.0,33.3 163.3,35.0 166.7,37.5 170.0,38.1 173.3,39.5 176.7,39.4 180.0,41.3 183.3,41.8 186.7,42.8 190.0,43.2 193.3,43.4 196.7,43.6 200.0,43.8"/></svg><span class="mc-d"><b>177 km</b> · 2400 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Gran Fondo Vitoria</span><span class="mc-s">Vitoria-Gasteiz</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,42.8 3.3,42.3 6.7,44.0 10.0,43.8 13.3,43.4 16.7,41.0 20.0,41.1 23.3,41.3 26.7,41.8 30.0,40.4 33.3,41.6 36.7,39.2 40.0,38.6 43.3,39.9 46.7,38.9 50.0,33.9 53.3,16.2 56.7,13.2 60.0,13.6 63.3,13.2 66.7,22.5 70.0,36.2 73.3,34.1 76.7,26.4 80.0,22.5 83.3,37.9 86.7,42.7 90.0,43.9 93.3,43.1 96.7,41.7 100.0,34.4 103.3,31.2 106.7,39.5 110.0,42.3 113.3,40.3 116.7,37.5 120.0,28.0 123.3,25.9 126.7,29.5 130.0,33.8 133.3,25.1 136.7,15.6 140.0,28.0 143.3,34.5 146.7,41.7 150.0,41.8 153.3,40.2 156.7,37.5 160.0,22.5 163.3,6.0 166.7,13.2 170.0,29.1 173.3,33.2 176.7,34.4 180.0,42.3 183.3,43.0 186.7,38.4 190.0,31.4 193.3,28.1 196.7,38.9 200.0,42.7 200,46"/><polyline points="0.0,42.8 3.3,42.3 6.7,44.0 10.0,43.8 13.3,43.4 16.7,41.0 20.0,41.1 23.3,41.3 26.7,41.8 30.0,40.4 33.3,41.6 36.7,39.2 40.0,38.6 43.3,39.9 46.7,38.9 50.0,33.9 53.3,16.2 56.7,13.2 60.0,13.6 63.3,13.2 66.7,22.5 70.0,36.2 73.3,34.1 76.7,26.4 80.0,22.5 83.3,37.9 86.7,42.7 90.0,43.9 93.3,43.1 96.7,41.7 100.0,34.4 103.3,31.2 106.7,39.5 110.0,42.3 113.3,40.3 116.7,37.5 120.0,28.0 123.3,25.9 126.7,29.5 130.0,33.8 133.3,25.1 136.7,15.6 140.0,28.0 143.3,34.5 146.7,41.7 150.0,41.8 153.3,40.2 156.7,37.5 160.0,22.5 163.3,6.0 166.7,13.2 170.0,29.1 173.3,33.2 176.7,34.4 180.0,42.3 183.3,43.0 186.7,38.4 190.0,31.4 193.3,28.1 196.7,38.9 200.0,42.7"/></svg><span class="mc-d"><b>207 km</b> · 3100 m · 6 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Itzulia Basque Challenge</span><span class="mc-s">Bergara (Guipúzcoa)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,35.7 3.3,31.5 6.7,18.7 10.0,12.6 13.3,16.7 16.7,18.5 20.0,26.5 23.3,31.3 26.7,35.2 30.0,36.5 33.3,37.2 36.7,37.7 40.0,34.0 43.3,23.9 46.7,14.2 50.0,6.1 53.3,12.2 56.7,19.4 60.0,26.9 63.3,37.7 66.7,38.7 70.0,35.0 73.3,24.8 76.7,32.6 80.0,44.0 83.3,43.7 86.7,41.4 90.0,40.6 93.3,37.2 96.7,39.0 100.0,38.5 103.3,38.6 106.7,34.3 110.0,24.2 113.3,14.5 116.7,6.0 120.0,12.0 123.3,19.0 126.7,26.5 130.0,37.4 133.3,38.7 136.7,35.2 140.0,24.9 143.3,32.4 146.7,43.8 150.0,43.6 153.3,41.4 156.7,40.4 160.0,37.2 163.3,39.0 166.7,38.6 170.0,37.9 173.3,36.9 176.7,34.6 180.0,31.5 183.3,23.6 186.7,13.7 190.0,23.3 193.3,33.9 196.7,36.8 200.0,38.2 200,46"/><polyline points="0.0,35.7 3.3,31.5 6.7,18.7 10.0,12.6 13.3,16.7 16.7,18.5 20.0,26.5 23.3,31.3 26.7,35.2 30.0,36.5 33.3,37.2 36.7,37.7 40.0,34.0 43.3,23.9 46.7,14.2 50.0,6.1 53.3,12.2 56.7,19.4 60.0,26.9 63.3,37.7 66.7,38.7 70.0,35.0 73.3,24.8 76.7,32.6 80.0,44.0 83.3,43.7 86.7,41.4 90.0,40.6 93.3,37.2 96.7,39.0 100.0,38.5 103.3,38.6 106.7,34.3 110.0,24.2 113.3,14.5 116.7,6.0 120.0,12.0 123.3,19.0 126.7,26.5 130.0,37.4 133.3,38.7 136.7,35.2 140.0,24.9 143.3,32.4 146.7,43.8 150.0,43.6 153.3,41.4 156.7,40.4 160.0,37.2 163.3,39.0 166.7,38.6 170.0,37.9 173.3,36.9 176.7,34.6 180.0,31.5 183.3,23.6 186.7,13.7 190.0,23.3 193.3,33.9 196.7,36.8 200.0,38.2"/></svg><span class="mc-d"><b>134 km</b> · 3600 m · 6 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">La Legendaria Gran Fondo</span><span class="mc-s">Ontinyent (Valencia)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,41.7 3.3,39.2 6.7,35.6 10.0,32.5 13.3,30.5 16.7,24.7 20.0,25.8 23.3,22.3 26.7,8.9 30.0,6.0 33.3,15.9 36.7,24.2 40.0,27.6 43.3,23.7 46.7,22.1 50.0,23.1 53.3,26.3 56.7,27.8 60.0,28.7 63.3,30.0 66.7,31.5 70.0,32.3 73.3,32.7 76.7,31.9 80.0,30.2 83.3,28.8 86.7,27.9 90.0,27.1 93.3,25.8 96.7,30.2 100.0,29.7 103.3,32.5 106.7,35.8 110.0,42.1 113.3,39.5 116.7,26.6 120.0,19.1 123.3,15.6 126.7,20.0 130.0,17.2 133.3,12.5 136.7,16.4 140.0,19.7 143.3,32.1 146.7,34.9 150.0,28.0 153.3,24.2 156.7,29.3 160.0,31.1 163.3,29.9 166.7,32.2 170.0,38.3 173.3,42.4 176.7,41.2 180.0,44.0 183.3,31.3 186.7,21.4 190.0,23.6 193.3,33.2 196.7,38.6 200.0,41.7 200,46"/><polyline points="0.0,41.7 3.3,39.2 6.7,35.6 10.0,32.5 13.3,30.5 16.7,24.7 20.0,25.8 23.3,22.3 26.7,8.9 30.0,6.0 33.3,15.9 36.7,24.2 40.0,27.6 43.3,23.7 46.7,22.1 50.0,23.1 53.3,26.3 56.7,27.8 60.0,28.7 63.3,30.0 66.7,31.5 70.0,32.3 73.3,32.7 76.7,31.9 80.0,30.2 83.3,28.8 86.7,27.9 90.0,27.1 93.3,25.8 96.7,30.2 100.0,29.7 103.3,32.5 106.7,35.8 110.0,42.1 113.3,39.5 116.7,26.6 120.0,19.1 123.3,15.6 126.7,20.0 130.0,17.2 133.3,12.5 136.7,16.4 140.0,19.7 143.3,32.1 146.7,34.9 150.0,28.0 153.3,24.2 156.7,29.3 160.0,31.1 163.3,29.9 166.7,32.2 170.0,38.3 173.3,42.4 176.7,41.2 180.0,44.0 183.3,31.3 186.7,21.4 190.0,23.6 193.3,33.2 196.7,38.6 200.0,41.7"/></svg><span class="mc-d"><b>175 km</b> · 3100 m · 5 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">La Magia del Grial</span><span class="mc-s">Huesca</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,32.4 3.3,34.4 6.7,36.5 10.0,38.0 13.3,37.8 16.7,39.1 20.0,43.2 23.3,44.0 26.7,42.4 30.0,40.7 33.3,30.5 36.7,30.4 40.0,31.0 43.3,32.4 46.7,29.7 50.0,28.2 53.3,27.4 56.7,27.6 60.0,32.5 63.3,35.7 66.7,31.7 70.0,27.5 73.3,24.3 76.7,31.1 80.0,27.9 83.3,25.7 86.7,25.1 90.0,31.4 93.3,35.3 96.7,36.3 100.0,33.1 103.3,31.5 106.7,40.6 110.0,42.5 113.3,39.5 116.7,38.5 120.0,35.6 123.3,32.4 126.7,18.3 130.0,16.2 133.3,19.3 136.7,19.5 140.0,25.8 143.3,18.8 146.7,6.5 150.0,15.9 153.3,20.0 156.7,12.5 160.0,12.9 163.3,6.0 166.7,13.0 170.0,18.7 173.3,15.7 176.7,22.0 180.0,19.5 183.3,16.5 186.7,13.3 190.0,11.7 193.3,23.9 196.7,29.6 200.0,31.9 200,46"/><polyline points="0.0,32.4 3.3,34.4 6.7,36.5 10.0,38.0 13.3,37.8 16.7,39.1 20.0,43.2 23.3,44.0 26.7,42.4 30.0,40.7 33.3,30.5 36.7,30.4 40.0,31.0 43.3,32.4 46.7,29.7 50.0,28.2 53.3,27.4 56.7,27.6 60.0,32.5 63.3,35.7 66.7,31.7 70.0,27.5 73.3,24.3 76.7,31.1 80.0,27.9 83.3,25.7 86.7,25.1 90.0,31.4 93.3,35.3 96.7,36.3 100.0,33.1 103.3,31.5 106.7,40.6 110.0,42.5 113.3,39.5 116.7,38.5 120.0,35.6 123.3,32.4 126.7,18.3 130.0,16.2 133.3,19.3 136.7,19.5 140.0,25.8 143.3,18.8 146.7,6.5 150.0,15.9 153.3,20.0 156.7,12.5 160.0,12.9 163.3,6.0 166.7,13.0 170.0,18.7 173.3,15.7 176.7,22.0 180.0,19.5 183.3,16.5 186.7,13.3 190.0,11.7 193.3,23.9 196.7,29.6 200.0,31.9"/></svg><span class="mc-d"><b>175 km</b> · 2600 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Marcha Cicloturista La Indomable</span><span class="mc-s">Berja (Almería)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,37.0 3.3,38.1 6.7,38.0 10.0,38.9 13.3,41.6 16.7,43.9 20.0,44.0 23.3,43.8 26.7,43.5 30.0,42.7 33.3,42.9 36.7,43.5 40.0,41.4 43.3,39.0 46.7,36.4 50.0,32.8 53.3,29.1 56.7,25.1 60.0,23.7 63.3,19.2 66.7,16.4 70.0,16.0 73.3,16.3 76.7,14.4 80.0,15.6 83.3,15.0 86.7,18.2 90.0,22.5 93.3,23.3 96.7,19.6 100.0,16.3 103.3,18.4 106.7,19.0 110.0,20.2 113.3,23.4 116.7,25.6 120.0,22.2 123.3,19.5 126.7,20.7 130.0,16.3 133.3,11.7 136.7,7.3 140.0,6.0 143.3,8.7 146.7,12.5 150.0,16.0 153.3,15.1 156.7,17.0 160.0,17.9 163.3,19.3 166.7,22.7 170.0,23.4 173.3,24.7 176.7,26.1 180.0,26.3 183.3,30.3 186.7,32.8 190.0,36.5 193.3,38.0 196.7,38.8 200.0,37.0 200,46"/><polyline points="0.0,37.0 3.3,38.1 6.7,38.0 10.0,38.9 13.3,41.6 16.7,43.9 20.0,44.0 23.3,43.8 26.7,43.5 30.0,42.7 33.3,42.9 36.7,43.5 40.0,41.4 43.3,39.0 46.7,36.4 50.0,32.8 53.3,29.1 56.7,25.1 60.0,23.7 63.3,19.2 66.7,16.4 70.0,16.0 73.3,16.3 76.7,14.4 80.0,15.6 83.3,15.0 86.7,18.2 90.0,22.5 93.3,23.3 96.7,19.6 100.0,16.3 103.3,18.4 106.7,19.0 110.0,20.2 113.3,23.4 116.7,25.6 120.0,22.2 123.3,19.5 126.7,20.7 130.0,16.3 133.3,11.7 136.7,7.3 140.0,6.0 143.3,8.7 146.7,12.5 150.0,16.0 153.3,15.1 156.7,17.0 160.0,17.9 163.3,19.3 166.7,22.7 170.0,23.4 173.3,24.7 176.7,26.1 180.0,26.3 183.3,30.3 186.7,32.8 190.0,36.5 193.3,38.0 196.7,38.8 200.0,37.0"/></svg><span class="mc-d"><b>188 km</b> · 4000 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Marcha Hermanos Herrada</span><span class="mc-s">Cuenca</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,43.8 3.3,43.9 6.7,42.5 10.0,40.9 13.3,38.5 16.7,34.0 20.0,26.3 23.3,24.1 26.7,20.8 30.0,17.2 33.3,19.3 36.7,18.1 40.0,13.4 43.3,10.6 46.7,10.2 50.0,12.0 53.3,14.8 56.7,18.9 60.0,25.9 63.3,27.4 66.7,26.0 70.0,25.9 73.3,20.3 76.7,15.4 80.0,12.6 83.3,6.0 86.7,6.3 90.0,10.2 93.3,12.0 96.7,12.5 100.0,7.8 103.3,10.1 106.7,10.8 110.0,13.4 113.3,7.6 116.7,10.7 120.0,18.6 123.3,22.0 126.7,26.5 130.0,33.7 133.3,40.1 136.7,39.5 140.0,32.5 143.3,25.0 146.7,19.4 150.0,13.6 153.3,10.5 156.7,10.1 160.0,11.6 163.3,14.4 166.7,15.6 170.0,22.9 173.3,29.5 176.7,34.7 180.0,38.1 183.3,41.3 186.7,43.2 190.0,43.0 193.3,42.8 196.7,42.9 200.0,44.0 200,46"/><polyline points="0.0,43.8 3.3,43.9 6.7,42.5 10.0,40.9 13.3,38.5 16.7,34.0 20.0,26.3 23.3,24.1 26.7,20.8 30.0,17.2 33.3,19.3 36.7,18.1 40.0,13.4 43.3,10.6 46.7,10.2 50.0,12.0 53.3,14.8 56.7,18.9 60.0,25.9 63.3,27.4 66.7,26.0 70.0,25.9 73.3,20.3 76.7,15.4 80.0,12.6 83.3,6.0 86.7,6.3 90.0,10.2 93.3,12.0 96.7,12.5 100.0,7.8 103.3,10.1 106.7,10.8 110.0,13.4 113.3,7.6 116.7,10.7 120.0,18.6 123.3,22.0 126.7,26.5 130.0,33.7 133.3,40.1 136.7,39.5 140.0,32.5 143.3,25.0 146.7,19.4 150.0,13.6 153.3,10.5 156.7,10.1 160.0,11.6 163.3,14.4 166.7,15.6 170.0,22.9 173.3,29.5 176.7,34.7 180.0,38.1 183.3,41.3 186.7,43.2 190.0,43.0 193.3,42.8 196.7,42.9 200.0,44.0"/></svg><span class="mc-d"><b>120 km</b> · 1900 m · 5 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Marxa 3 Nacions</span><span class="mc-s">Puigcerdà (Girona)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,32.2 3.3,33.8 6.7,33.8 10.0,34.4 13.3,34.4 16.7,34.6 20.0,36.0 23.3,36.3 26.7,36.5 30.0,36.5 33.3,36.7 36.7,37.4 40.0,38.2 43.3,38.5 46.7,39.1 50.0,40.3 53.3,40.8 56.7,41.5 60.0,42.1 63.3,42.8 66.7,43.4 70.0,44.0 73.3,43.0 76.7,42.5 80.0,41.5 83.3,40.8 86.7,39.9 90.0,39.2 93.3,38.3 96.7,37.3 100.0,36.2 103.3,34.0 106.7,31.4 110.0,28.8 113.3,26.5 116.7,24.5 120.0,23.1 123.3,20.8 126.7,17.8 130.0,14.6 133.3,11.6 136.7,7.9 140.0,6.0 143.3,9.8 146.7,13.0 150.0,15.4 153.3,18.5 156.7,17.9 160.0,17.4 163.3,19.8 166.7,22.4 170.0,24.5 173.3,26.0 176.7,27.5 180.0,29.8 183.3,30.9 186.7,31.2 190.0,31.4 193.3,32.9 196.7,33.7 200.0,32.3 200,46"/><polyline points="0.0,32.2 3.3,33.8 6.7,33.8 10.0,34.4 13.3,34.4 16.7,34.6 20.0,36.0 23.3,36.3 26.7,36.5 30.0,36.5 33.3,36.7 36.7,37.4 40.0,38.2 43.3,38.5 46.7,39.1 50.0,40.3 53.3,40.8 56.7,41.5 60.0,42.1 63.3,42.8 66.7,43.4 70.0,44.0 73.3,43.0 76.7,42.5 80.0,41.5 83.3,40.8 86.7,39.9 90.0,39.2 93.3,38.3 96.7,37.3 100.0,36.2 103.3,34.0 106.7,31.4 110.0,28.8 113.3,26.5 116.7,24.5 120.0,23.1 123.3,20.8 126.7,17.8 130.0,14.6 133.3,11.6 136.7,7.9 140.0,6.0 143.3,9.8 146.7,13.0 150.0,15.4 153.3,18.5 156.7,17.9 160.0,17.4 163.3,19.8 166.7,22.4 170.0,24.5 173.3,26.0 176.7,27.5 180.0,29.8 183.3,30.9 186.7,31.2 190.0,31.4 193.3,32.9 196.7,33.7 200.0,32.3"/></svg><span class="mc-d"><b>140 km</b> · 2100 m · 2 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Mediterranean Epic Gran Fondo</span><span class="mc-s">Oropesa del Mar (Castellón)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,44.0 3.3,43.9 6.7,42.3 10.0,37.5 13.3,32.6 16.7,34.8 20.0,35.3 23.3,34.5 26.7,34.5 30.0,35.5 33.3,32.2 36.7,27.4 40.0,20.9 43.3,19.0 46.7,17.9 50.0,21.1 53.3,26.9 56.7,27.1 60.0,26.1 63.3,24.4 66.7,22.4 70.0,20.5 73.3,17.6 76.7,11.9 80.0,8.9 83.3,10.0 86.7,6.0 90.0,8.4 93.3,10.1 96.7,12.9 100.0,16.3 103.3,18.6 106.7,17.9 110.0,14.8 113.3,14.2 116.7,12.6 120.0,13.3 123.3,18.5 126.7,22.2 130.0,27.1 133.3,23.3 136.7,24.3 140.0,26.7 143.3,27.6 146.7,27.2 150.0,29.0 153.3,23.9 156.7,20.7 160.0,21.2 163.3,27.2 166.7,29.1 170.0,31.4 173.3,34.2 176.7,35.2 180.0,35.8 183.3,35.9 186.7,37.4 190.0,40.2 193.3,41.5 196.7,43.4 200.0,44.0 200,46"/><polyline points="0.0,44.0 3.3,43.9 6.7,42.3 10.0,37.5 13.3,32.6 16.7,34.8 20.0,35.3 23.3,34.5 26.7,34.5 30.0,35.5 33.3,32.2 36.7,27.4 40.0,20.9 43.3,19.0 46.7,17.9 50.0,21.1 53.3,26.9 56.7,27.1 60.0,26.1 63.3,24.4 66.7,22.4 70.0,20.5 73.3,17.6 76.7,11.9 80.0,8.9 83.3,10.0 86.7,6.0 90.0,8.4 93.3,10.1 96.7,12.9 100.0,16.3 103.3,18.6 106.7,17.9 110.0,14.8 113.3,14.2 116.7,12.6 120.0,13.3 123.3,18.5 126.7,22.2 130.0,27.1 133.3,23.3 136.7,24.3 140.0,26.7 143.3,27.6 146.7,27.2 150.0,29.0 153.3,23.9 156.7,20.7 160.0,21.2 163.3,27.2 166.7,29.1 170.0,31.4 173.3,34.2 176.7,35.2 180.0,35.8 183.3,35.9 186.7,37.4 190.0,40.2 193.3,41.5 196.7,43.4 200.0,44.0"/></svg><span class="mc-d"><b>198 km</b> · 3600 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Memorial Luis Ocaña (Conquense)</span><span class="mc-s">Priego (Cuenca)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,42.8 3.3,44.0 6.7,42.8 10.0,41.7 13.3,42.5 16.7,41.0 20.0,41.7 23.3,36.7 26.7,32.6 30.0,34.5 33.3,36.6 36.7,34.3 40.0,31.4 43.3,26.9 46.7,28.8 50.0,37.2 53.3,35.2 56.7,27.5 60.0,25.1 63.3,25.8 66.7,24.5 70.0,24.6 73.3,19.8 76.7,14.5 80.0,10.6 83.3,9.1 86.7,9.1 90.0,8.2 93.3,12.1 96.7,15.4 100.0,19.4 103.3,17.1 106.7,12.6 110.0,7.7 113.3,6.0 116.7,7.4 120.0,10.9 123.3,12.2 126.7,13.3 130.0,14.6 133.3,21.0 136.7,30.4 140.0,32.6 143.3,33.6 146.7,34.1 150.0,34.8 153.3,34.6 156.7,36.4 160.0,31.4 163.3,28.6 166.7,35.0 170.0,36.1 173.3,38.6 176.7,39.6 180.0,41.4 183.3,41.1 186.7,42.4 190.0,41.8 193.3,42.8 196.7,43.9 200.0,42.5 200,46"/><polyline points="0.0,42.8 3.3,44.0 6.7,42.8 10.0,41.7 13.3,42.5 16.7,41.0 20.0,41.7 23.3,36.7 26.7,32.6 30.0,34.5 33.3,36.6 36.7,34.3 40.0,31.4 43.3,26.9 46.7,28.8 50.0,37.2 53.3,35.2 56.7,27.5 60.0,25.1 63.3,25.8 66.7,24.5 70.0,24.6 73.3,19.8 76.7,14.5 80.0,10.6 83.3,9.1 86.7,9.1 90.0,8.2 93.3,12.1 96.7,15.4 100.0,19.4 103.3,17.1 106.7,12.6 110.0,7.7 113.3,6.0 116.7,7.4 120.0,10.9 123.3,12.2 126.7,13.3 130.0,14.6 133.3,21.0 136.7,30.4 140.0,32.6 143.3,33.6 146.7,34.1 150.0,34.8 153.3,34.6 156.7,36.4 160.0,31.4 163.3,28.6 166.7,35.0 170.0,36.1 173.3,38.6 176.7,39.6 180.0,41.4 183.3,41.1 186.7,42.4 190.0,41.8 193.3,42.8 196.7,43.9 200.0,42.5"/></svg><span class="mc-d"><b>98 km</b> · 1500 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Montsec-Montsec</span><span class="mc-s">Balaguer (Lleida)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,43.9 3.3,44.0 6.7,42.6 10.0,36.4 13.3,30.5 16.7,27.8 20.0,28.0 23.3,27.6 26.7,18.7 30.0,15.9 33.3,26.2 36.7,30.2 40.0,35.1 43.3,38.6 46.7,38.7 50.0,38.2 53.3,36.5 56.7,32.9 60.0,35.7 63.3,36.0 66.7,33.8 70.0,33.4 73.3,30.5 76.7,27.4 80.0,25.2 83.3,18.6 86.7,17.0 90.0,11.3 93.3,6.0 96.7,9.1 100.0,18.4 103.3,24.6 106.7,29.4 110.0,35.4 113.3,39.3 116.7,35.8 120.0,28.5 123.3,30.9 126.7,28.4 130.0,20.8 133.3,13.2 136.7,7.4 140.0,13.3 143.3,21.7 146.7,21.0 150.0,29.0 153.3,36.7 156.7,37.7 160.0,38.8 163.3,37.2 166.7,35.8 170.0,28.1 173.3,27.0 176.7,34.1 180.0,34.1 183.3,39.9 186.7,42.3 190.0,39.0 193.3,41.8 196.7,43.3 200.0,43.6 200,46"/><polyline points="0.0,43.9 3.3,44.0 6.7,42.6 10.0,36.4 13.3,30.5 16.7,27.8 20.0,28.0 23.3,27.6 26.7,18.7 30.0,15.9 33.3,26.2 36.7,30.2 40.0,35.1 43.3,38.6 46.7,38.7 50.0,38.2 53.3,36.5 56.7,32.9 60.0,35.7 63.3,36.0 66.7,33.8 70.0,33.4 73.3,30.5 76.7,27.4 80.0,25.2 83.3,18.6 86.7,17.0 90.0,11.3 93.3,6.0 96.7,9.1 100.0,18.4 103.3,24.6 106.7,29.4 110.0,35.4 113.3,39.3 116.7,35.8 120.0,28.5 123.3,30.9 126.7,28.4 130.0,20.8 133.3,13.2 136.7,7.4 140.0,13.3 143.3,21.7 146.7,21.0 150.0,29.0 153.3,36.7 156.7,37.7 160.0,38.8 163.3,37.2 166.7,35.8 170.0,28.1 173.3,27.0 176.7,34.1 180.0,34.1 183.3,39.9 186.7,42.3 190.0,39.0 193.3,41.8 196.7,43.3 200.0,43.6"/></svg><span class="mc-d"><b>190 km</b> · 3300 m · 5 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Mussara Villanueva del Pardillo</span><span class="mc-s">Villanueva del Pardillo (Madrid)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,37.2 3.3,36.7 6.7,36.4 10.0,36.5 13.3,36.6 16.7,36.2 20.0,35.7 23.3,36.4 26.7,37.4 30.0,38.8 33.3,40.8 36.7,38.6 40.0,41.7 43.3,42.4 46.7,43.3 50.0,44.0 53.3,43.9 56.7,40.8 60.0,36.1 63.3,35.5 66.7,34.3 70.0,34.6 73.3,31.4 76.7,30.6 80.0,25.5 83.3,26.7 86.7,24.3 90.0,21.9 93.3,18.3 96.7,12.3 100.0,8.0 103.3,6.0 106.7,13.0 110.0,10.5 113.3,11.4 116.7,17.6 120.0,16.0 123.3,9.2 126.7,10.8 130.0,14.9 133.3,17.5 136.7,23.6 140.0,26.2 143.3,28.3 146.7,26.8 150.0,25.8 153.3,30.4 156.7,32.3 160.0,33.3 163.3,35.2 166.7,32.4 170.0,30.2 173.3,30.2 176.7,33.8 180.0,38.0 183.3,41.4 186.7,41.0 190.0,39.8 193.3,37.3 196.7,36.3 200.0,37.1 200,46"/><polyline points="0.0,37.2 3.3,36.7 6.7,36.4 10.0,36.5 13.3,36.6 16.7,36.2 20.0,35.7 23.3,36.4 26.7,37.4 30.0,38.8 33.3,40.8 36.7,38.6 40.0,41.7 43.3,42.4 46.7,43.3 50.0,44.0 53.3,43.9 56.7,40.8 60.0,36.1 63.3,35.5 66.7,34.3 70.0,34.6 73.3,31.4 76.7,30.6 80.0,25.5 83.3,26.7 86.7,24.3 90.0,21.9 93.3,18.3 96.7,12.3 100.0,8.0 103.3,6.0 106.7,13.0 110.0,10.5 113.3,11.4 116.7,17.6 120.0,16.0 123.3,9.2 126.7,10.8 130.0,14.9 133.3,17.5 136.7,23.6 140.0,26.2 143.3,28.3 146.7,26.8 150.0,25.8 153.3,30.4 156.7,32.3 160.0,33.3 163.3,35.2 166.7,32.4 170.0,30.2 173.3,30.2 176.7,33.8 180.0,38.0 183.3,41.4 186.7,41.0 190.0,39.8 193.3,37.3 196.7,36.3 200.0,37.1"/></svg><span class="mc-d"><b>167 km</b> · 2800 m · 4 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Occident Bilbao Bilbao</span><span class="mc-s">Bilbao</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,43.6 3.3,41.4 6.7,43.8 10.0,44.0 13.3,44.0 16.7,44.0 20.0,43.5 23.3,43.5 26.7,42.6 30.0,41.2 33.3,35.0 36.7,35.8 40.0,43.9 43.3,39.5 46.7,31.0 50.0,34.0 53.3,41.9 56.7,42.8 60.0,43.0 63.3,37.5 66.7,33.0 70.0,29.2 73.3,25.2 76.7,26.1 80.0,37.4 83.3,43.9 86.7,42.1 90.0,41.7 93.3,41.3 96.7,40.1 100.0,38.3 103.3,38.8 106.7,34.9 110.0,31.1 113.3,38.9 116.7,40.9 120.0,39.2 123.3,40.0 126.7,39.5 130.0,37.7 133.3,36.3 136.7,31.9 140.0,29.9 143.3,20.9 146.7,10.9 150.0,23.6 153.3,33.1 156.7,36.5 160.0,38.0 163.3,36.8 166.7,22.9 170.0,7.3 173.3,6.0 176.7,6.8 180.0,23.9 183.3,39.8 186.7,40.2 190.0,39.3 193.3,37.0 196.7,37.6 200.0,42.4 200,46"/><polyline points="0.0,43.6 3.3,41.4 6.7,43.8 10.0,44.0 13.3,44.0 16.7,44.0 20.0,43.5 23.3,43.5 26.7,42.6 30.0,41.2 33.3,35.0 36.7,35.8 40.0,43.9 43.3,39.5 46.7,31.0 50.0,34.0 53.3,41.9 56.7,42.8 60.0,43.0 63.3,37.5 66.7,33.0 70.0,29.2 73.3,25.2 76.7,26.1 80.0,37.4 83.3,43.9 86.7,42.1 90.0,41.7 93.3,41.3 96.7,40.1 100.0,38.3 103.3,38.8 106.7,34.9 110.0,31.1 113.3,38.9 116.7,40.9 120.0,39.2 123.3,40.0 126.7,39.5 130.0,37.7 133.3,36.3 136.7,31.9 140.0,29.9 143.3,20.9 146.7,10.9 150.0,23.6 153.3,33.1 156.7,36.5 160.0,38.0 163.3,36.8 166.7,22.9 170.0,7.3 173.3,6.0 176.7,6.8 180.0,23.9 183.3,39.8 186.7,40.2 190.0,39.3 193.3,37.0 196.7,37.6 200.0,42.4"/></svg><span class="mc-d"><b>125 km</b> · 1600 m · 2 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Ribeira Sacra Cycling Road</span><span class="mc-s">Luintra (Ourense)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,19.3 3.3,15.4 6.7,19.0 10.0,22.2 13.3,23.1 16.7,18.3 20.0,19.2 23.3,15.7 26.7,13.3 30.0,8.4 33.3,7.4 36.7,13.5 40.0,12.3 43.3,9.9 46.7,7.5 50.0,9.2 53.3,12.9 56.7,13.2 60.0,6.0 63.3,6.0 66.7,10.3 70.0,10.1 73.3,11.3 76.7,12.0 80.0,14.4 83.3,19.0 86.7,25.7 90.0,28.8 93.3,27.9 96.7,22.8 100.0,17.0 103.3,24.5 106.7,29.9 110.0,35.6 113.3,32.9 116.7,34.0 120.0,29.2 123.3,27.3 126.7,23.5 130.0,18.5 133.3,14.5 136.7,10.2 140.0,10.6 143.3,15.4 146.7,16.5 150.0,18.7 153.3,21.5 156.7,23.1 160.0,28.3 163.3,35.0 166.7,41.7 170.0,41.3 173.3,42.3 176.7,41.0 180.0,44.0 183.3,42.5 186.7,32.4 190.0,24.8 193.3,19.3 196.7,14.9 200.0,19.2 200,46"/><polyline points="0.0,19.3 3.3,15.4 6.7,19.0 10.0,22.2 13.3,23.1 16.7,18.3 20.0,19.2 23.3,15.7 26.7,13.3 30.0,8.4 33.3,7.4 36.7,13.5 40.0,12.3 43.3,9.9 46.7,7.5 50.0,9.2 53.3,12.9 56.7,13.2 60.0,6.0 63.3,6.0 66.7,10.3 70.0,10.1 73.3,11.3 76.7,12.0 80.0,14.4 83.3,19.0 86.7,25.7 90.0,28.8 93.3,27.9 96.7,22.8 100.0,17.0 103.3,24.5 106.7,29.9 110.0,35.6 113.3,32.9 116.7,34.0 120.0,29.2 123.3,27.3 126.7,23.5 130.0,18.5 133.3,14.5 136.7,10.2 140.0,10.6 143.3,15.4 146.7,16.5 150.0,18.7 153.3,21.5 156.7,23.1 160.0,28.3 163.3,35.0 166.7,41.7 170.0,41.3 173.3,42.3 176.7,41.0 180.0,44.0 183.3,42.5 186.7,32.4 190.0,24.8 193.3,19.3 196.7,14.9 200.0,19.2"/></svg><span class="mc-d"><b>120 km</b> · 2700 m · 6 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Sesé Bike Tour</span><span class="mc-s">Urrea de Gaén (Teruel)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,42.6 3.3,44.0 6.7,41.9 10.0,42.3 13.3,41.1 16.7,39.9 20.0,36.9 23.3,37.5 26.7,36.0 30.0,35.0 33.3,33.4 36.7,31.8 40.0,25.7 43.3,28.3 46.7,19.9 50.0,16.8 53.3,16.1 56.7,16.3 60.0,18.5 63.3,21.6 66.7,23.7 70.0,23.5 73.3,24.8 76.7,28.1 80.0,28.6 83.3,25.5 86.7,22.4 90.0,27.3 93.3,30.5 96.7,32.5 100.0,34.3 103.3,32.6 106.7,27.6 110.0,24.3 113.3,20.0 116.7,14.2 120.0,9.6 123.3,9.8 126.7,6.0 130.0,13.0 133.3,18.6 136.7,13.2 140.0,7.9 143.3,9.0 146.7,11.9 150.0,16.4 153.3,17.8 156.7,16.0 160.0,16.3 163.3,18.1 166.7,21.4 170.0,24.7 173.3,25.5 176.7,27.2 180.0,28.1 183.3,37.7 186.7,40.9 190.0,42.1 193.3,41.9 196.7,43.9 200.0,42.6 200,46"/><polyline points="0.0,42.6 3.3,44.0 6.7,41.9 10.0,42.3 13.3,41.1 16.7,39.9 20.0,36.9 23.3,37.5 26.7,36.0 30.0,35.0 33.3,33.4 36.7,31.8 40.0,25.7 43.3,28.3 46.7,19.9 50.0,16.8 53.3,16.1 56.7,16.3 60.0,18.5 63.3,21.6 66.7,23.7 70.0,23.5 73.3,24.8 76.7,28.1 80.0,28.6 83.3,25.5 86.7,22.4 90.0,27.3 93.3,30.5 96.7,32.5 100.0,34.3 103.3,32.6 106.7,27.6 110.0,24.3 113.3,20.0 116.7,14.2 120.0,9.6 123.3,9.8 126.7,6.0 130.0,13.0 133.3,18.6 136.7,13.2 140.0,7.9 143.3,9.0 146.7,11.9 150.0,16.4 153.3,17.8 156.7,16.0 160.0,16.3 163.3,18.1 166.7,21.4 170.0,24.7 173.3,25.5 176.7,27.2 180.0,28.1 183.3,37.7 186.7,40.9 190.0,42.1 193.3,41.9 196.7,43.9 200.0,42.6"/></svg><span class="mc-d"><b>166 km</b> · 2500 m · 6 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">Sotosalbos-Sotosalbos &quot;La Nico&quot;</span><span class="mc-s">Sotosalbos (Segovia)</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,34.0 3.3,35.1 6.7,34.9 10.0,33.6 13.3,35.0 16.7,36.1 20.0,35.5 23.3,35.3 26.7,35.0 30.0,34.8 33.3,33.9 36.7,32.1 40.0,31.6 43.3,29.0 46.7,25.9 50.0,17.6 53.3,10.6 56.7,6.0 60.0,7.7 63.3,8.4 66.7,7.5 70.0,13.6 73.3,19.0 76.7,23.9 80.0,28.0 83.3,31.8 86.7,34.7 90.0,35.3 93.3,35.8 96.7,35.9 100.0,36.9 103.3,36.5 106.7,34.7 110.0,28.8 113.3,22.2 116.7,16.4 120.0,11.6 123.3,11.4 126.7,17.1 130.0,22.2 133.3,27.0 136.7,31.2 140.0,33.7 143.3,34.7 146.7,34.8 150.0,38.3 153.3,41.0 156.7,40.9 160.0,42.0 163.3,43.8 166.7,44.0 170.0,41.3 173.3,38.9 176.7,40.0 180.0,39.0 183.3,34.8 186.7,35.0 190.0,36.1 193.3,36.1 196.7,35.2 200.0,33.9 200,46"/><polyline points="0.0,34.0 3.3,35.1 6.7,34.9 10.0,33.6 13.3,35.0 16.7,36.1 20.0,35.5 23.3,35.3 26.7,35.0 30.0,34.8 33.3,33.9 36.7,32.1 40.0,31.6 43.3,29.0 46.7,25.9 50.0,17.6 53.3,10.6 56.7,6.0 60.0,7.7 63.3,8.4 66.7,7.5 70.0,13.6 73.3,19.0 76.7,23.9 80.0,28.0 83.3,31.8 86.7,34.7 90.0,35.3 93.3,35.8 96.7,35.9 100.0,36.9 103.3,36.5 106.7,34.7 110.0,28.8 113.3,22.2 116.7,16.4 120.0,11.6 123.3,11.4 126.7,17.1 130.0,22.2 133.3,27.0 136.7,31.2 140.0,33.7 143.3,34.7 146.7,34.8 150.0,38.3 153.3,41.0 156.7,40.9 160.0,42.0 163.3,43.8 166.7,44.0 170.0,41.3 173.3,38.9 176.7,40.0 180.0,39.0 183.3,34.8 186.7,35.0 190.0,36.1 193.3,36.1 196.7,35.2 200.0,33.9"/></svg><span class="mc-d"><b>133 km</b> · 2100 m · 2 subidas</span></li>
+          <li class="mc-card"><span class="mc-n">The Millars UCI Gran Fondo World Series</span><span class="mc-s">Castellón de la Plana</span><svg class="mc-prof" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,46 0.0,43.8 3.3,43.1 6.7,43.3 10.0,43.6 13.3,44.0 16.7,43.8 20.0,43.1 23.3,42.1 26.7,40.7 30.0,39.8 33.3,39.6 36.7,35.8 40.0,32.6 43.3,30.4 46.7,27.8 50.0,24.1 53.3,19.5 56.7,18.8 60.0,23.0 63.3,27.6 66.7,31.1 70.0,33.6 73.3,33.6 76.7,34.5 80.0,30.0 83.3,31.4 86.7,32.3 90.0,32.5 93.3,31.7 96.7,28.1 100.0,28.7 103.3,21.0 106.7,13.1 110.0,6.5 113.3,6.0 116.7,11.6 120.0,15.1 123.3,14.0 126.7,10.8 130.0,17.1 133.3,22.1 136.7,27.2 140.0,26.6 143.3,29.7 146.7,32.4 150.0,30.8 153.3,29.0 156.7,32.9 160.0,32.5 163.3,35.6 166.7,35.6 170.0,35.3 173.3,32.9 176.7,36.2 180.0,39.0 183.3,38.6 186.7,39.7 190.0,40.4 193.3,41.3 196.7,42.4 200.0,43.2 200,46"/><polyline points="0.0,43.8 3.3,43.1 6.7,43.3 10.0,43.6 13.3,44.0 16.7,43.8 20.0,43.1 23.3,42.1 26.7,40.7 30.0,39.8 33.3,39.6 36.7,35.8 40.0,32.6 43.3,30.4 46.7,27.8 50.0,24.1 53.3,19.5 56.7,18.8 60.0,23.0 63.3,27.6 66.7,31.1 70.0,33.6 73.3,33.6 76.7,34.5 80.0,30.0 83.3,31.4 86.7,32.3 90.0,32.5 93.3,31.7 96.7,28.1 100.0,28.7 103.3,21.0 106.7,13.1 110.0,6.5 113.3,6.0 116.7,11.6 120.0,15.1 123.3,14.0 126.7,10.8 130.0,17.1 133.3,22.1 136.7,27.2 140.0,26.6 143.3,29.7 146.7,32.4 150.0,30.8 153.3,29.0 156.7,32.9 160.0,32.5 163.3,35.6 166.7,35.6 170.0,35.3 173.3,32.9 176.7,36.2 180.0,39.0 183.3,38.6 186.7,39.7 190.0,40.4 193.3,41.3 196.7,42.4 200.0,43.2"/></svg><span class="mc-d"><b>158 km</b> · 2000 m · 3 subidas</span></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PLANES SIN MARCHA -->
+  <section id="sin-marcha" class="section section-marcha">
+    <div class="container">
+      <div class="section-header">
+        <span class="pill-label">Planes sin marcha</span>
+        <h2>Entre marcha y marcha, también hay plan.</h2>
+        <p class="section-subtitle">
+          La temporada no es solo la semana de la marcha. Eliges qué toca ahora aunque no tengas fecha: <strong>cuatro planes sin marcha</strong>, con la misma sencillez de siempre y en vatios, pulso o sensaciones. Tú decides cuántas semanas; nosotros te proponemos lo justo.
+        </p>
+      </div>
+
+      <div class="mx-layout">
+        <div class="mx-media">
+          <div class="single-phone" role="button" tabindex="0" onclick="openModal('img/sin-marcha.webp', 'Planes sin marcha: elige qué toca ahora')">
+            <div class="phone-mockup sm">
+              <div class="phone-notch"></div>
+              <img width="864" height="1766" src="img/sin-marcha.webp" alt="Pantalla de Globerus para elegir un plan sin marcha: Rueda libre, Crucero, Cimientos y Despegue" loading="lazy">
+            </div>
+            <span class="zoom-hint">🔍 Toca para ampliar</span>
+          </div>
+        </div>
+
+        <div class="mx-grid">
+          <div class="mx-card blk-card">
+            <span class="blk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2"/><path d="M10.2 9.5v5M13.8 9.5v5"/></svg></span>
+            <div>
+              <span class="mx-card-tag">Recuperación · 1 a 4 semanas</span>
+              <h3>Rueda libre</h3>
+              <p class="blk-lead">Suelta piernas y vuelve con ganas</p>
+              <p>Después de una marcha o de un parón: pocos días, cortos y suaves. Sin mirar el reloj, para que vuelvas con ganas al siguiente plan.</p>
+            </div>
+          </div>
+          <div class="mx-card blk-card">
+            <span class="blk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12c2.4-3 4.8-3 7.2 0s4.8 3 7.2 0c1.4-1.8 2.8-2.4 4.6-1.6"/><path d="M2.5 17.5h19" opacity=".45"/></svg></span>
+            <div>
+              <span class="mx-card-tag">Mantenimiento · 4 a 16 semanas</span>
+              <h3>Crucero</h3>
+              <p class="blk-lead">Sigue en forma sin pensar en una fecha</p>
+              <p>Una sesión de calidad a la semana y el resto suave. Para cuando no preparas nada concreto pero no quieres perder lo ganado.</p>
+            </div>
+          </div>
+          <div class="mx-card blk-card">
+            <span class="blk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6"/><path d="M9.6 4.3L12 6.4l2.4-2.1M9.6 19.7l2.4-2.1 2.4 2.1M4.5 10.3l3.1-.9-.8-3M19.2 13.7l-3.1.9.8 3M4.5 13.7l3.1.9-.8 3M19.2 10.3l-3.1-.9.8-3"/></svg></span>
+            <div>
+              <span class="mx-card-tag">Invierno · 6 a 16 semanas</span>
+              <h3>Cimientos</h3>
+              <p class="blk-lead">Horas tranquilas, rodillo y fuerza</p>
+              <p>La base de toda la temporada: zona 2, baja cadencia y fuerza en casa o en el gimnasio. Lo que no se ve en verano, se construye aquí.</p>
+            </div>
+          </div>
+          <div class="mx-card blk-card">
+            <span class="blk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 20.5h19" opacity=".45"/><path d="M3 20.5l5-5 3 2 7-9"/><path d="M14.2 8.5H18v3.8"/></svg></span>
+            <div>
+              <span class="mx-card-tag">Pretemporada · 4 a 10 semanas</span>
+              <h3>Despegue</h3>
+              <p class="blk-lead">Despierta el motor antes de tu marcha</p>
+              <p>Sweet spot y umbral que van subiendo y algo de VO2 corto. Llegas con chispa a empezar el plan de tu marcha.</p>
+            </div>
+          </div>
+          <div class="mx-card mx-card-main blk-next">
+            <span class="mx-card-tag">¿Y ahora qué?</span>
+            <h3>Cuando acabas un plan, te proponemos el siguiente</h3>
+            <p>Terminas la marcha y te sugiere <strong>Rueda libre</strong>. Acabas Cimientos y toca <strong>Despegue</strong>. Y si no sabes por dónde empezar, te propone el plan que encaja con la época del año. Tu temporada completa, de una marcha a la siguiente, sin pensar.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- SOPORTE, COPIA DE SEGURIDAD Y PREGUNTAS FRECUENTES -->
   <section id="faq" class="section section-darker">
     <div class="container">
@@ -444,94 +635,54 @@
       </div>
 
       <div class="faq-container">
-        <!-- FAQ 1 -->
-        <details class="faq-item" open>
-          <summary class="faq-question">
-            <span>¿Qué es el iCM y para qué sirve?</span>
-            <span class="faq-icon">+</span>
-          </summary>
-          <div class="faq-answer">
-            <p>
-              El <strong>iCM</strong> significa <em>Índice de Carga frente a la Marcha</em>. Te indica cuánto esfuerzo supone 
-              cada salida en comparación con la exigencia total del día de la marcha. Así sabes si tus tiradas largas 
-              te están preparando adecuadamente para la distancia y el desnivel real de la prueba.
-            </p>
-          </div>
-        </details>
-
-        <!-- FAQ 2 -->
-        <details class="faq-item">
-          <summary class="faq-question">
-            <span>¿Qué pasa si ayer o esta semana no pude entrenar?</span>
-            <span class="faq-icon">+</span>
-          </summary>
-          <div class="faq-answer">
-            <p>
-              ¡Absolutamente nada! Puedes usar la función <strong>✎ Ajustar</strong> para 
-              cambiar la sesión a otro día o elegir una alternativa (hacerla más corta, más suave o descanso).
-            </p>
-          </div>
-        </details>
-
-        <!-- FAQ 3 -->
-        <details class="faq-item">
+        <details class="faq-item" id="strava">
           <summary class="faq-question">
             <span>¿Es obligatorio tener Strava o un ciclocomputador caro?</span>
             <span class="faq-icon">+</span>
           </summary>
           <div class="faq-answer">
-            <p>
-              No. Strava es completamente opcional. Si lo conectas, tus salidas se marcan solas; pero si no lo tienes, 
-              puedes marcar las casillas de bici, gimnasio y flexibilidad a mano con un solo toque. Tampoco necesitas 
-              potenciómetro: puedes usar el <strong>Modo Sensaciones</strong> (del 1 al 10) o el <strong>Modo Pulso</strong>.
-            </p>
+            <p>No. Strava es opcional: si no lo tienes, marcas cada sesión a mano con un toque y el plan cuenta con lo previsto. Si lo conectas, la app toma la duración real y los km de tus salidas. Tampoco necesitas potenciómetro: puedes entrenar en <strong>Modo Pulso</strong> o en <strong>Modo Sensaciones</strong> (del 1 al 10).</p>
+            <p class="faq-mode"><strong>Vatios:</strong> sin Strava, las sesiones marcadas cuentan con las horas y la carga del plan.</p>
+            <p class="faq-mode"><strong>Pulso:</strong> sin Strava no hay pulso: la sesión marcada cuenta con lo previsto. Con Strava se toma también tu pulso medio.</p>
+            <p class="faq-mode"><strong>Sensaciones:</strong> marcas la sesión y dices cómo ha ido.</p>
+
           </div>
         </details>
-
-        <!-- FAQ 4 -->
-        <details class="faq-item">
+        <details class="faq-item" id="no-pude">
           <summary class="faq-question">
-            <span>¿Puedo importar un plan desde Excel o una hoja de cálculo?</span>
+            <span>¿Qué pasa si ayer o esta semana no pude entrenar?</span>
             <span class="faq-icon">+</span>
           </summary>
           <div class="faq-answer">
-            <p>
-              Sí. Si tu entrenador te pasa un plan o prefieres diseñarlo tú en una hoja de cálculo, Globerus te permite 
-              descargar una plantilla e importarlo fácilmente desde <em>Ajustes → Plan y marcha → Hoja de cálculo</em>.
-            </p>
-            <p style="margin-top: 0.8rem;">
-              👉 <a href="instrucciones-importacion-plan.html" target="_blank" rel="noopener noreferrer" class="link-highlight" style="color: var(--lime); font-weight: 700; text-decoration: underline;">Ver instrucciones detalladas para la importación y plantilla CSV</a>
-            </p>
+            <p>¡Absolutamente nada! Puedes usar la función <strong>✎ Ajustar</strong> para cambiar la sesión a otro día o elegir una alternativa (hacerla más corta, más suave o descanso).</p>
+
           </div>
         </details>
-
-        <!-- FAQ 5 -->
-        <details class="faq-item">
+        <details class="faq-item" id="datos">
           <summary class="faq-question">
             <span>¿Cómo funciona la copia de seguridad y la privacidad de mis datos?</span>
             <span class="faq-icon">+</span>
           </summary>
           <div class="faq-answer">
-            <p>
-              Tus datos se guardan en tu propio móvil y cuentan con <strong>copia automática en tu cuenta de Google Drive</strong> (gestionada por Android una vez al día con wifi y cargando). Globerus no tiene servidores externos ni almacena tus planes ni cuentas. Si cambias de móvil e instalas Globerus desde Google Play con tu cuenta, tu plan se recupera solo. Además, en <em>Ajustes → Ayuda, copia y soporte</em> puedes guardar o restaurar una copia manual en un archivo en cualquier momento.
-            </p>
+            <p>Tus datos se guardan en tu móvil y en el archivo <em>Descargas/Globerus/globerus_auto_backup.json</em>, que se actualiza solo. Para cambiar de móvil, usa <strong>Enviar copia</strong> y, en el nuevo, <strong>Restaurar plan</strong> (en <em>Ajustes → Guardar y cargar plan</em>). De Strava solo se guardan completas en el móvil las actividades de los últimos 7 días; de antes, un resumen. La copia no lleva nada de Strava, y si desconectas Strava se borra lo que vino de Strava.</p>
+            <p>Más detalle en la <a href="politica-de-privacidad.html" class="faq-mail-link">política de privacidad</a>.</p>
+
           </div>
         </details>
-
-        <!-- FAQ 6 -->
-        <details class="faq-item">
+        <details class="faq-item" id="soporte">
           <summary class="faq-question">
             <span>¿Cómo contacto con soporte si tengo algún problema?</span>
             <span class="faq-icon">+</span>
           </summary>
           <div class="faq-answer">
-            <p>
-              En la app, dentro de <em>Ayuda, copia y soporte</em>, tienes el botón <strong>Escribir a soporte</strong>. 
-              Te abrirá directamente el correo con el ID de tu plan (ej. <code>GLB-RV9N-55</code>) para que te ayudemos de inmediato. 
-              También puedes escribir directamente a: 
-              <a href="mailto:soporte@globerus.com" class="faq-mail-link">soporte@globerus.com</a>.
-            </p>
+            <p>En la app, en <em>Ajustes → Ayuda y soporte</em>, tienes el botón <strong>Escribir a soporte</strong>. Te abre el correo con el ID de tu plan (ej. <code>GLB-RV9N-55</code>), tu marcha y la versión, para que te ayudemos enseguida. También puedes escribir directamente a <a href="mailto:soporte@globerus.com" class="faq-mail-link">soporte@globerus.com</a>.</p>
+
           </div>
+        </details>
+        <p style="text-align:center;margin-top:1.6rem">
+          <a href="ayuda.html" class="btn btn-primary">Ver todas las preguntas</a>
+        </p>
+      </div>
         </details>
 
       </div>
@@ -574,12 +725,12 @@
               <li><span>✔</span> Sesiones clave (★ estrella lima) y ajuste con "Plan B" cuando la semana se complique.</li>
               <li><span>✔</span> Previsión del tiempo en tus sesiones (ubicación o localidad fija).</li>
               <li><span>✔</span> El puerto de tu temporada, métricas de evolución y tarjeta FINISHER oficial para compartir.</li>
-              <li><span>✔</span> Sin registros ni cuentas: tus datos se quedan en tu móvil, con copia automática en tu Google Drive.</li>
+              <li><span>✔</span> Sin registros ni cuentas: tus datos se quedan en tu móvil.</li>
             </ul>
 
             <div class="pricing-cta-box">
               <a href="#proximamente" onclick="openLaunchModal(event)" class="btn btn-primary btn-lg btn-icon-row btn-google-play">
-                <img src="img/google-play-store-badge.svg" alt="Google Play" class="btn-play-badge-img">
+                <img width="180" height="53" src="img/google-play-store-badge.svg" alt="Google Play" class="btn-play-badge-img" loading="lazy" decoding="async">
                 <span class="btn-text">Descubre cómo funciona</span>
               </a>
             </div>
@@ -608,7 +759,7 @@
     <div class="container footer-inner">
       <div class="footer-left">
         <a href="#" class="brand">
-          <img src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
+          <img width="368" height="368" src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
           <span class="logo-text">globerus</span>
         </a>
         <p class="footer-slogan">Un plan ciclista sencillo para preparar tu próximo reto con constancia, pedalada a pedalada.</p>
@@ -621,12 +772,12 @@
           <a href="#filosofia">Filosofía</a>
           <a href="#pantallas">Pantallas</a>
           <a href="#rodillo">Entreno con voz</a>
-          <a href="#modos">Modos de entreno</a>
           <a href="instrucciones-importacion-plan.html">Importar Plan Propio</a>
+          <a href="#sin-marcha">Planes sin marcha</a>
         </div>
         <div class="footer-col">
           <strong>Soporte y Ayuda</strong>
-          <a href="#faq">Preguntas Frecuentes</a>
+          <a href="ayuda.html">Preguntas Frecuentes</a>
           <a href="instrucciones-importacion-plan.html" target="_blank" rel="noopener noreferrer">Importar plan (CSV)</a>
           <a href="Globerus_plantilla_plan.csv" download="Globerus_plantilla_plan.csv">Plantilla CSV</a>
           <a href="mailto:soporte@globerus.com">soporte@globerus.com</a>
@@ -649,7 +800,7 @@
   <div class="modal-backdrop" id="imageModal" aria-hidden="true" onclick="closeModal()">
     <div class="modal-content" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeModal()" aria-label="Cerrar ventana">✕</button>
-      <img id="modalImg" src="" alt="Captura ampliada">
+      <img id="modalImg" src="" alt="Captura ampliada" loading="lazy" decoding="async">
       <p class="modal-caption" id="modalCaption"></p>
     </div>
   </div>
@@ -663,14 +814,16 @@
       <p class="launch-desc">
         Estamos ultimando los detalles para el lanzamiento oficial de Globerus en Google Play.
       </p>
-      <div class="launch-support-box">
-        <p class="launch-support-text">
-          Si estás interesado en probar la aplicación o ser de los primeros en acceder cuando esté disponible, escríbenos a:
-        </p>
-        <a href="mailto:soporte@globerus.com?subject=Interesado%20en%20el%20acceso%20a%20Globerus" class="launch-email-btn">
-          <span>✉️ soporte@globerus.com</span>
-        </a>
-      </div>
+      <form class="launch-form" name="avisame" onsubmit="return enviarAvisame(event)" novalidate>
+        <p class="launch-hp"><label>No rellenar: <input name="web"></label></p>
+        <p class="launch-support-text">Déjanos tu correo y te avisamos el día que salga. Quien empiece desde el principio será <strong>pionero</strong> y tendrá ventajas.</p>
+        <div class="launch-form-row">
+          <input type="email" name="email" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
+          <button type="submit" class="btn btn-primary">Avisadme</button>
+        </div>
+        <label class="launch-ok-priv"><input type="checkbox" name="acepto" required><span>Acepto que Globerus use mi correo solo para avisarme del lanzamiento (<a href="politica-de-privacidad.html#avisame" target="_blank" rel="noopener">privacidad</a>).</span></label>
+        <p class="launch-form-msg" role="status" aria-live="polite"></p>
+      </form>
       <button type="button" class="btn btn-secondary btn-launch-ok" onclick="closeLaunchModal()">Entendido</button>
     </div>
   </div>

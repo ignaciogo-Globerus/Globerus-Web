@@ -359,11 +359,6 @@ a {
   color: var(--lime);
 }
 
-.strava-word {
-  color: #FC4C02;
-  font-weight: 700;
-}
-
 .perk-item strong {
   color: var(--text-main);
 }
@@ -650,7 +645,7 @@ a {
   background: var(--bg-card);
 }
 
-.comp-card-pro {
+.comp-card-fallo {
   background: rgba(18, 24, 32, 0.6);
   border-color: rgba(239, 68, 68, 0.2);
 }
@@ -2226,3 +2221,86 @@ a {
     word-break: break-all;
   }
 }
+
+/* ===== TU MARCHA Y PLANES SIN MARCHA ===== */
+.mx-layout{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start;margin-top:8px}
+.mx-media{position:sticky;top:96px;display:flex;justify-content:center}
+.mx-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mx-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:20px;transition:var(--transition)}
+.mx-card:hover{background:var(--bg-card-hover);border-color:var(--border-light)}
+.mx-card-main{grid-column:1/-1;border-color:rgba(200,242,60,.35);background:linear-gradient(135deg,rgba(200,242,60,.07),var(--bg-card) 60%)}
+.mx-card-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--lime);margin-bottom:6px}
+.mx-card h3{font-size:1.08rem;margin:0 0 6px;color:var(--text-main)}
+.mx-card p{margin:0;color:var(--text-muted);font-size:.93rem;line-height:1.55}
+.mx-marchas{margin-top:28px;padding:16px 20px;border:1px dashed var(--border-light);border-radius:var(--radius-md);color:var(--text-muted);font-size:.92rem;line-height:1.7}
+.mx-marchas strong{color:var(--text-main);margin-right:6px}
+.mx-more{color:var(--lime);white-space:nowrap}
+@media (max-width:900px){.mx-layout{grid-template-columns:1fr}.mx-media{position:static}}
+@media (max-width:600px){.mx-grid{grid-template-columns:1fr}}
+.section-marcha{background:radial-gradient(ellipse at 50% 0%,rgba(200,242,60,.05),transparent 60%),var(--bg-main);border-top:1px solid var(--border-color)}
+.mx-card-wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 220px;gap:20px;align-items:center}
+.mx-card-shot{cursor:zoom-in;text-align:center}
+.mx-card-shot img{width:100%;border-radius:12px;border:1px solid var(--border-light);display:block}
+.mx-card-shot .zoom-hint{display:inline-block;margin-top:6px}
+@media (max-width:600px){.mx-card-wide{grid-template-columns:1fr}.mx-card-shot img{max-width:320px;margin:0 auto}}
+
+/* Planes sin marcha */
+.blk-card{display:flex;gap:16px;align-items:flex-start}
+.blk-ico{flex:none;width:52px;height:52px;border-radius:50%;background:var(--bg-main);border:1.5px solid var(--border-light);display:grid;place-items:center;box-shadow:0 0 18px var(--lime-glow)}
+.blk-ico svg{width:28px;height:28px;fill:none;stroke:var(--lime);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.blk-card .blk-lead{color:var(--text-main);font-weight:600;margin-bottom:6px}
+.blk-next{margin-top:4px}
+#sin-marcha{background:radial-gradient(ellipse at 50% 0%,rgba(200,242,60,.06),transparent 60%),var(--bg-deep)}
+
+/* Strava: la palabra en su naranja oficial */
+.strava-word{color:var(--strava-orange);font-weight:700}
+
+
+/* Preguntas frecuentes por temas y por modo (29 nov 2026) */
+.faq-group{margin:1.8rem 0 .6rem;font-size:.95rem;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.faq-group:first-child{margin-top:0}
+.faq-question small{font-weight:500;opacity:.65;font-size:.8em}
+.faq-answer .faq-mode{margin-top:.5rem;padding-left:.8rem;border-left:2px solid rgba(255,255,255,.15)}
+
+/* Carrusel de marchas (29 nov 2026): pasan solas y se pueden mover con el ratón, el dedo o las flechas */
+.mx-marchas-carrusel{margin-top:32px}
+.mc-tit{color:var(--text-muted,#9aa6b8);margin:0 0 14px;font-size:.95rem}
+.mc-tit b{color:var(--text-main,#fff)}
+.mc-wrap{position:relative}
+.mc-vp{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:14px 0 22px;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);outline:none}
+.mc-vp::-webkit-scrollbar{display:none}
+.mc-vp.arrastra{cursor:grabbing}
+.mc-vp.arrastra .mc-card{pointer-events:none}
+.mc-track{display:flex;gap:16px;width:max-content;margin:0;padding:0 4px;list-style:none;user-select:none}
+.mc-arr{position:absolute;top:50%;z-index:2;width:42px;height:42px;margin-top:-21px;border-radius:50%;border:1px solid var(--border-light,#2c3c52);background:rgba(11,15,20,.85);color:var(--lime,#c8f23c);font-size:28px;line-height:38px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.5);transition:background .2s,transform .2s}
+.mc-arr:hover{background:var(--bg-card-hover,#17202c);transform:scale(1.08)}
+.mc-prev{left:-6px}.mc-next{right:-6px}
+.mc-card{flex:none;width:210px;padding:14px 14px 12px;border-radius:16px;background:linear-gradient(180deg,var(--bg-card-hover,#17202c),var(--bg-card,#121820));border:1px solid var(--border-color,#212d3d);box-shadow:0 10px 24px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:4px;transition:transform .25s,border-color .25s}
+.mc-card:nth-child(odd){transform:translateY(6px)}
+.mc-card:hover{transform:translateY(-4px);border-color:var(--lime,#c8f23c)}
+.mc-n{font-weight:700;font-size:.95rem;line-height:1.2;color:var(--text-main,#fff);min-height:2.4em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mc-s{font-size:.78rem;color:var(--text-muted,#9aa6b8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc-prof{width:100%;height:46px;margin:6px 0 4px}
+.mc-prof polygon{fill:rgba(200,242,60,.16)}
+.mc-prof polyline{fill:none;stroke:var(--lime,#c8f23c);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.mc-d{font-size:.8rem;color:var(--text-muted,#9aa6b8)}
+.mc-d b{color:var(--lime,#c8f23c)}
+@media (max-width:600px){.mc-arr{width:36px;height:36px;margin-top:-18px;font-size:24px;line-height:32px}}
+
+/* Formulario «Avisadme» del aviso de lanzamiento (29 nov 2026) */
+.launch-form{background:var(--bg-subtle,#192330);border:1px solid var(--border-color,#212d3d);border-radius:14px;padding:16px;margin:18px 0 14px;text-align:left}
+.launch-form .launch-support-text{margin:0 0 12px}
+.launch-form-row{display:flex;gap:8px;flex-wrap:wrap}
+.launch-form-row input{flex:1 1 180px;min-width:0;padding:12px 14px;border-radius:10px;border:1px solid var(--border-light,#2c3c52);background:var(--bg-main,#0b0f14);color:var(--text-main,#fff);font:inherit}
+.launch-form-row input:focus{outline:2px solid var(--lime,#c8f23c);outline-offset:1px}
+.launch-form-row .btn{flex:1 1 auto;padding:12px 18px}
+.launch-ok-priv{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:.8rem;color:var(--text-muted,#9aa6b8);line-height:1.4}
+.launch-ok-priv a{color:var(--lime,#c8f23c)}
+.launch-ok-priv input{margin-top:2px;accent-color:var(--lime,#c8f23c)}
+.launch-form-msg{margin:10px 0 0;font-size:.9rem;font-weight:600}
+.launch-form-msg.ok{color:var(--lime,#c8f23c)}.launch-form-msg.ko{color:#ff7a7a}
+.launch-hp{position:absolute;left:-9999px}
+.launch-mail-fb{display:inline-block;margin-top:6px;color:var(--lime,#c8f23c);text-decoration:underline;font-weight:700}
+
+.faq-answer ul{margin:.6rem 0 0 1.1rem;padding:0;list-style:disc}
+.faq-answer li{margin:.35rem 0;line-height:1.5}

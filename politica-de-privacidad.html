@@ -6,10 +6,8 @@
   <title>Política de Privacidad — Globerus</title>
   <meta name="description" content="Política de Privacidad y Protección de Datos de Globerus conforme al RGPD (Reglamento UE 2016/679) y la LOPDGDD en España.">
   <meta name="theme-color" content="#121820">
+  <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/logo.png">
   <link rel="apple-touch-icon" href="img/logo.png">
 </head>
@@ -19,7 +17,7 @@
   <header class="header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <img src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
+        <img width="368" height="368" src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
         <span class="logo-text">globerus</span>
       </a>
       <nav class="nav-menu">
@@ -33,7 +31,7 @@
     <div class="container legal-container">
       <span class="pill-label">Protección de Datos · RGPD & LOPDGDD</span>
       <h1 class="legal-title">Política de Privacidad</h1>
-      <p class="legal-updated">Última actualización: 23 de noviembre de 2026</p>
+      <p class="legal-updated">Última actualización: 29 de noviembre de 2026</p>
 
       <div class="legal-body">
         <section class="legal-section">
@@ -68,6 +66,8 @@
             <li><strong>Parámetros del reto deportivo:</strong> marcha, fecha, distancia (km), desnivel y puertos. Finalidad: calendarizar la curva de carga y descanso. Solo en tu móvil.</li>
             <li><strong>Frecuencia cardíaca (dato de salud):</strong> si la introduces o conectas un sensor de pulso o un potenciómetro por Bluetooth, sus lecturas se usan únicamente durante la sesión para mostrarte tus zonas y tu resumen. Se procesan solo en tu móvil y <strong>nunca se envían a ningún servidor</strong>. Base legal: tu consentimiento explícito al introducirlas o conectar el sensor, que puedes retirar en cualquier momento borrándolas o desconectándolo.</li>
             <li><strong>Conexión voluntaria con Strava:</strong> si decides conectar Strava, la app recibe tus actividades para comprobar los entrenamientos hechos. Solo se conservan completas las actividades de los últimos 7 días; de periodos anteriores se guarda un resumen de volumen y cumplimiento. Todo ello se guarda solo en tu móvil. La autorización con Strava pasa por nuestro servidor intermediario (apartado 6) para no guardar en la app la clave secreta de Globerus; ese servidor no almacena tus actividades ni tus credenciales. Al desconectar Strava desde Ajustes, todos los datos importados se eliminan de tu móvil de inmediato. El uso de Strava se rige además por la política de privacidad de Strava.</li>
+            <li id="avisame"><strong>Aviso de lanzamiento (web):</strong> si nos dejas tu correo en globerus.com para que te avisemos cuando la app esté disponible, lo usamos <strong>solo para ese aviso</strong> (y, como mucho, otro sobre las ventajas de pionero). Base legal: tu consentimiento. El correo se guarda en el almacén de Cloudflare, Inc. que usa nuestro servidor intermediario (apartado 6). Puedes pedir que lo borremos en cualquier momento escribiendo a soporte@globerus.com; si no, lo borramos cuando ya no haga falta para el aviso.</li>
+            <li><strong>Código o enlace de club:</strong> si instalas Globerus desde el enlace de un club o escribes su código (por ejemplo, el de un club ciclista), la app guarda en tu móvil qué club es para mostrar sus colores y su icono. Si instalas desde un enlace de club, Google Play le indica a la app de qué enlace vienes (dato de instalación, sin datos personales); la app lo lee una sola vez en tu móvil y no lo envía a ningún servidor. Puedes quitarlo en <em>Ajustes → Ayuda y soporte → ¿Tienes un código?</em>.</li>
             <li><strong>Tiempo meteorológico:</strong> si consultas el tiempo, la app envía el municipio elegido o, si activas la ubicación, unas coordenadas aproximadas (radio de unos 1 km) para pedir la previsión a WeatherAPI.com a través de nuestro servidor intermediario. Globerus no almacena ni rastrea tu historial de ubicación.</li>
           </ul>
         </section>
@@ -105,7 +105,7 @@
           <h2>6. Proveedores y transferencias internacionales</h2>
           <p>Para funcionar, Globerus se apoya en estos proveedores, que actúan como encargados del tratamiento:</p>
           <ul>
-            <li><strong>Cloudflare, Inc.</strong> y <strong>Netlify, Inc.</strong> (respaldo): servidor intermediario para Strava y el tiempo, y almacenamiento del identificador de la fecha de alta (apartado 4).</li>
+            <li><strong>Cloudflare, Inc.</strong> y <strong>Netlify, Inc.</strong> (respaldo): servidor intermediario para Strava y el tiempo, y almacenamiento del identificador de la fecha de alta (apartado 4). Cloudflare guarda además los correos del aviso de lanzamiento (apartado 3). Ambos alojan la web.</li>
             <li><strong>Google (Firebase):</strong> estadísticas de uso y errores (apartado 5).</li>
             <li><strong>WeatherAPI.com:</strong> previsión meteorológica a partir del municipio o la ubicación aproximada (apartado 3).</li>
             <li><strong>Strava:</strong> solo si la conectas; Strava trata tus datos como responsable independiente según su propia política.</li>
@@ -170,7 +170,7 @@
     <div class="container footer-inner">
       <div class="footer-left">
         <a href="index.html" class="brand">
-          <img src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
+          <img width="368" height="368" src="img/logo.png" alt="Globerus Icon" class="brand-logo-img">
           <span class="logo-text">globerus</span>
         </a>
         <p class="footer-slogan">Un plan ciclista sencillo para preparar tu próximo reto con constancia.</p>
@@ -184,6 +184,7 @@
         </div>
         <div class="footer-col">
           <strong>Contacto</strong>
+          <a href="ayuda.html">Preguntas frecuentes</a>
           <a href="mailto:soporte@globerus.com">soporte@globerus.com</a>
         </div>
       </div>
