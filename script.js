@@ -160,3 +160,34 @@ function enviarAvisame(e){
       msg.className='launch-form-msg ko';msg.innerHTML='Ahora mismo no podemos guardarlo. <a class="launch-mail-fb" href="'+mt+'">Envíanoslo por correo</a> y te apuntamos a mano.';})
     .then(function(){clearTimeout(to);b.disabled=false;});
   return false;}
+
+/* Carrusel en móvil para grupos de capturas: deslizar con el dedo o con las flechas */
+(function(){
+  var st=document.createElement('style');st.textContent='.sw-arr,.sw-dots{display:none} @media (max-width:768px){ .sw-wrap{position:relative;width:100%;min-width:0;max-width:100%} .hero-phones-wrapper.sw,.feature-media.two-phones.sw{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;justify-content:flex-start!important;align-items:flex-start;gap:16px;overflow-x:auto!important;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px calc((100% - min(260px,74vw))/2) 4px;max-width:100%;perspective:none;position:relative} .sw::-webkit-scrollbar{display:none} .sw>*{flex:0 0 min(260px,74vw)!important;scroll-snap-align:center;scroll-snap-stop:always;margin:0!important;order:0!important} .sw>.hero-phones-glow{display:none} .sw .phone-card .phone-mockup,.sw .single-phone .phone-mockup{margin-left:auto;margin-right:auto} .sw-arr{display:grid;place-items:center;position:absolute;top:42%;z-index:5;width:40px;height:40px;margin-top:-20px;border-radius:50%;border:1px solid var(--border-light);background:rgba(11,15,20,.85);color:var(--lime);font-size:26px;line-height:1;cursor:pointer;backdrop-filter:blur(6px);transition:opacity .2s} .sw-prev{left:4px}.sw-next{right:4px} .sw-arr[disabled]{opacity:0;pointer-events:none} .sw-dots{display:flex;justify-content:center;gap:6px;margin-top:12px} .sw-dots i{width:7px;height:7px;border-radius:4px;background:var(--border-light);transition:width .2s,background .2s} .sw-dots i.on{width:18px;background:var(--lime)} }';document.head.appendChild(st);
+  var groups=document.querySelectorAll('.hero-phones-wrapper, .feature-media.two-phones');
+  groups.forEach(function(g){
+    var items=Array.prototype.filter.call(g.children,function(c){return !c.classList.contains('hero-phones-glow');});
+    if(items.length<2)return;
+    g.classList.add('sw');
+    var wrap=document.createElement('div');wrap.className='sw-wrap';
+    g.parentNode.insertBefore(wrap,g);wrap.appendChild(g);
+    var prev=document.createElement('button'),next=document.createElement('button');
+    prev.type=next.type='button';prev.className='sw-arr sw-prev';next.className='sw-arr sw-next';
+    prev.setAttribute('aria-label','Anterior');next.setAttribute('aria-label','Siguiente');
+    prev.textContent='‹';next.textContent='›';wrap.appendChild(prev);wrap.appendChild(next);
+    var dots=document.createElement('div');dots.className='sw-dots';
+    items.forEach(function(){dots.appendChild(document.createElement('i'));});wrap.appendChild(dots);
+    function ordered(){return items.slice().sort(function(a,b){return a.offsetLeft-b.offsetLeft;});}
+    function cur(){var o=ordered(),c=g.scrollLeft+g.clientWidth/2,best=0,bd=1e9;
+      o.forEach(function(it,i){var d=Math.abs(it.offsetLeft+it.offsetWidth/2-c);if(d<bd){bd=d;best=i;}});return best;}
+    function go(i){var o=ordered();i=Math.max(0,Math.min(o.length-1,i));var it=o[i];
+      g.scrollTo({left:it.offsetLeft+it.offsetWidth/2-g.clientWidth/2,behavior:'smooth'});}
+    function upd(){var i=cur(),n=items.length;prev.disabled=i<=0;next.disabled=i>=n-1;
+      Array.prototype.forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i);});}
+    prev.addEventListener('click',function(){go(cur()-1);});
+    next.addEventListener('click',function(){go(cur()+1);});
+    var t;g.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(upd,60);},{passive:true});
+    window.addEventListener('resize',upd);
+    setTimeout(function(){ if(window.innerWidth<=768){ var o=ordered(); var start=g.classList.contains('hero-phones-wrapper')?Math.floor(o.length/2):0; if(start){var it=o[start];g.scrollLeft=it.offsetLeft+it.offsetWidth/2-g.clientWidth/2;} } upd(); },80);
+  });
+})();
