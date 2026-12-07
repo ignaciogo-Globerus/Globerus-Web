@@ -191,3 +191,15 @@ function enviarAvisame(e){
     setTimeout(function(){ if(window.innerWidth<=768){ var o=ordered(); var start=g.classList.contains('hero-phones-wrapper')?Math.floor(o.length/2):0; if(start){var it=o[start];g.scrollLeft=it.offsetLeft+it.offsetWidth/2-g.clientWidth/2;} } upd(); },80);
   });
 })();
+
+/* Pregunta «Importar tu plan» en las FAQ de la portada (si el HTML aún no la trae) */
+(function(){
+  if(document.getElementById('importar'))return;
+  var ref=document.getElementById('datos');if(!ref||!ref.classList.contains('faq-item'))return;
+  var d=document.createElement('details');d.className='faq-item';d.id='importar';
+  d.innerHTML='<summary class="faq-question"><span>¿Puedo importar mi propio plan o el de mi entrenador?</span><span class="faq-icon">+</span></summary>'+
+    '<div class="faq-answer"><p>Sí. Prepara el plan en una hoja de cálculo (Excel, Google Sheets…) con la plantilla de Globerus e impórtalo desde <em>Ajustes → Guardar y cargar plan → Importar plan desde hoja de cálculo</em>. Globerus lo convierte en tu plan con sus sesiones, la guía por voz y el seguimiento de siempre.</p>'+
+    '<p style="margin-top:0.8rem;">👉 <a href="instrucciones-importacion-plan.html" style="color:var(--lime);font-weight:700;text-decoration:underline;">Ver cómo importar tu plan y descargar la plantilla</a></p></div>';
+  ref.parentNode.insertBefore(d,ref);
+  if(location.hash==='#importar'){d.open=true;d.scrollIntoView();}
+})();
