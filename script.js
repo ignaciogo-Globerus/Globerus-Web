@@ -152,10 +152,13 @@ function enviarAvisame(e){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){msg.className='launch-form-msg ko';msg.textContent='Revisa el correo.';return false;}
   if(!f.acepto.checked){msg.className='launch-form-msg ko';msg.textContent='Marca la casilla para poder avisarte.';return false;}
   b.disabled=true;msg.className='launch-form-msg';msg.textContent='Enviando…';
-  var ac=window.AbortController?new AbortController():null;var to=setTimeout(function(){if(ac)ac.abort();},8000);
-  fetch('https://globerus-strava.globerus.workers.dev/avisame',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,acepto:true,web:f.web.value,src:location.hostname}),signal:ac?ac.signal:undefined})
-    .then(function(r){if(!r.ok)throw 0;msg.className='launch-form-msg ok';msg.textContent='¡Hecho! Te avisaremos en cuanto Globerus esté en Google Play.';f.reset();})
-    .catch(function(){   // Cloudflare no responde (p. ej. bloqueos durante el fútbol): se envía por correo a soporte
+  var bd=JSON.stringify({email:em,acepto:true,web:f.web.value,src:location.hostname}),to=0;
+  function av(u){var ac=window.AbortController?new AbortController():null;clearTimeout(to);to=setTimeout(function(){if(ac)ac.abort();},8000);
+    return fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:bd,signal:ac?ac.signal:undefined}).then(function(r){if(!r.ok)throw 0;});}
+  av('https://globerus-strava.globerus.workers.dev/avisame')
+    .catch(function(){return av('https://globerus.netlify.app/avisame');})   // respaldo: Netlify (mismo almacén)
+    .then(function(){msg.className='launch-form-msg ok';msg.textContent='¡Hecho! Te avisaremos en cuanto Globerus esté en Google Play.';f.reset();})
+    .catch(function(){   // ni Cloudflare ni Netlify responden: se envía por correo a soporte
       var mt='mailto:soporte@globerus.com?subject='+encodeURIComponent('Avisadme del lanzamiento de Globerus')+'&body='+encodeURIComponent('Hola, quiero que me aviséis cuando Globerus esté disponible.\nMi correo: '+em+'\nAcepto que uséis mi correo solo para este aviso.');
       msg.className='launch-form-msg ko';msg.innerHTML='Ahora mismo no podemos guardarlo. <a class="launch-mail-fb" href="'+mt+'">Envíanoslo por correo</a> y te apuntamos a mano.';})
     .then(function(){clearTimeout(to);b.disabled=false;});
