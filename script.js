@@ -156,14 +156,14 @@ function enviarAvisame(e){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){msg.className='launch-form-msg ko';msg.textContent='Revisa el correo.';return false;}
   if(!f.acepto.checked){msg.className='launch-form-msg ko';msg.textContent='Marca la casilla para poder avisarte.';return false;}
   b.disabled=true;msg.className='launch-form-msg';msg.textContent='Enviando…';
-  var bd=JSON.stringify({email:em,acepto:true,web:f.web.value,src:location.hostname}),to=0;
+  var ios=f.dataset.src==='ios',bd=JSON.stringify({email:em,acepto:true,web:f.web.value,src:ios?'ios':location.hostname}),to=0;
   function av(u){var ac=window.AbortController?new AbortController():null;clearTimeout(to);to=setTimeout(function(){if(ac)ac.abort();},8000);
     return fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:bd,signal:ac?ac.signal:undefined}).then(function(r){if(!r.ok)throw 0;});}
   av('https://globerus-strava.globerus.workers.dev/avisame')
     .catch(function(){return av('https://globerus.netlify.app/avisame');})   // respaldo: Netlify (mismo almacén)
-    .then(function(){msg.className='launch-form-msg ok';msg.textContent='¡Hecho! Te avisaremos en cuanto Globerus esté en Google Play.';f.reset();})
+    .then(function(){msg.className='launch-form-msg ok';msg.textContent=ios?'¡Hecho! Te escribiremos solo cuando Globerus llegue a iPhone.':'¡Hecho! Te avisaremos en cuanto Globerus esté en Google Play.';f.reset();})
     .catch(function(){   // ni Cloudflare ni Netlify responden: se envía por correo a soporte
-      var mt='mailto:soporte@globerus.com?subject='+encodeURIComponent('Avisadme del lanzamiento de Globerus')+'&body='+encodeURIComponent('Hola, quiero que me aviséis cuando Globerus esté disponible.\nMi correo: '+em+'\nAcepto que uséis mi correo solo para este aviso.');
+      var mt='mailto:soporte@globerus.com?subject='+encodeURIComponent(ios?'Avisadme cuando Globerus llegue a iPhone':'Avisadme del lanzamiento de Globerus')+'&body='+encodeURIComponent('Hola, quiero que me aviséis cuando Globerus esté disponible'+(ios?' para iPhone':'')+'.\nMi correo: '+em+'\nAcepto que uséis mi correo solo para este aviso.');
       msg.className='launch-form-msg ko';msg.innerHTML='Ahora mismo no podemos guardarlo. <a class="launch-mail-fb" href="'+mt+'">Envíanoslo por correo</a> y te apuntamos a mano.';})
     .then(function(){clearTimeout(to);b.disabled=false;});
   return false;}
@@ -223,7 +223,25 @@ function enviarAvisame(e){
     }else if(/descargar/i.test(a.textContent)){a.textContent='Acceso anticipado';}
     var box=a.closest('.hero-actions,.pricing-cta-box');
     if(box&&!box.querySelector('.ea-note')){var n=document.createElement('p');n.className='ea-note';
-      n.textContent='Versión en pruebas en Google Play: puede tener algún fallo. Tu opinión nos ayuda.';box.appendChild(n);}
+      n.textContent='Versión en pruebas en Google Play: puede tener algún fallo. Tu opinión nos ayuda.';box.appendChild(n);
+      var q=document.createElement('p');q.className='ea-note ios-note';q.innerHTML='¿Tienes iPhone? <a href="/#ios" onclick="return openIosModal(event)">Avísame cuando llegue a iOS</a>';box.appendChild(q);}
   });
-  if(links.length){var st=document.createElement('style');st.textContent='.ea-note{flex-basis:100%;width:100%;margin:10px 0 0;font-size:13px;color:var(--text-muted,#8995ab)}';document.head.appendChild(st);}
+  if(links.length){var st=document.createElement('style');st.textContent='.ea-note{flex-basis:100%;width:100%;margin:10px 0 0;font-size:13px;color:var(--text-muted,#8995ab)}.ios-note{margin-top:4px}.ios-note a{color:var(--lime,#c8f23c);font-weight:600;text-decoration:underline;text-underline-offset:2px}';document.head.appendChild(st);}
 })();
+
+/* iPhone: la misma ventana de aviso, para pedir la versión de iOS (el Worker guarda el origen «ios»; se ve en /stats) */
+function openIosModal(e){
+  var modal=document.getElementById('launchModal');
+  if(!modal){if(e)return true;location.href='/#ios';return false;}   // en páginas sin la ventana, se abre en la portada
+  if(e)e.preventDefault();
+  var f=modal.querySelector('form.launch-form');f.dataset.src='ios';
+  modal.querySelector('.launch-badge').textContent='📱 iPhone';
+  modal.querySelector('.launch-title').textContent='Globerus para iPhone';
+  modal.querySelector('.launch-desc').textContent='De momento Globerus solo está en Android. Estamos midiendo cuánta gente lo quiere en iPhone para decidir cuándo sacarlo.';
+  modal.querySelector('.launch-support-text').textContent='Déjanos tu correo y te escribimos solo cuando llegue a iOS. Cuantas más peticiones, antes llega.';
+  modal.querySelector('.launch-ok-priv span').innerHTML='Acepto que Globerus use mi correo solo para avisarme cuando llegue a iPhone (<a href="politica-de-privacidad.html#avisame" target="_blank" rel="noopener">privacidad</a>).';
+  var m=modal.querySelector('.launch-form-msg');m.textContent='';m.className='launch-form-msg';
+  modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+  var i=f.querySelector('input[type=email]');if(i)setTimeout(function(){i.focus();},50);
+  return false;}
+if(location.hash==='#ios')window.addEventListener('load',function(){openIosModal();});
