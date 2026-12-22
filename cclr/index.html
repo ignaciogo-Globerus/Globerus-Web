@@ -59,6 +59,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-betw
   .bar span{font-size:12px}
 }
 @media (max-width:480px){.grid{grid-template-columns:1fr}.phones{height:360px}.phones img{width:170px}.band{padding:24px}}
+.gal img{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(6,20,61,.94);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:26px;line-height:1;cursor:pointer}
+.lb .x{top:14px;right:14px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#c7d3f5;font-weight:700}
 </style>
 </head>
 <body>
@@ -114,5 +120,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-betw
 </div></section>
 
 <footer><div class="wrap"><span>Globerus es una app independiente. No es una web oficial del Club Ciclista Las Rozas.</span><span><a href="/">globerus.com</a> · <a href="../politica-de-privacidad.html">Privacidad</a> · <a href="../terminos-y-condiciones.html">Términos</a> · <a href="../ayuda.html">Ayuda</a></span></div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada"><button class="x" aria-label="Cerrar">×</button><button class="pv" aria-label="Anterior">‹</button><img alt=""><button class="nx" aria-label="Siguiente">›</button><p></p></div>
+<script>(function(){var L=document.getElementById('lb'),I=L.querySelector('img'),T=L.querySelector('p'),G=[].slice.call(document.querySelectorAll('.gal img')),k=0,x0=null;
+function show(n){k=(n+G.length)%G.length;I.src=G[k].src;I.alt=G[k].alt;var c=G[k].parentNode.querySelector('figcaption');T.textContent=c?c.textContent:'';L.classList.add('on');document.body.style.overflow='hidden';}
+function hide(){L.classList.remove('on');document.body.style.overflow='';}
+G.forEach(function(g,n){g.addEventListener('click',function(){show(n);});});
+L.querySelector('.x').onclick=hide;L.querySelector('.pv').onclick=function(e){e.stopPropagation();show(k-1);};L.querySelector('.nx').onclick=function(e){e.stopPropagation();show(k+1);};
+L.addEventListener('click',function(e){if(e.target===L)hide();});
+document.addEventListener('keydown',function(e){if(!L.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1);});
+L.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});L.addEventListener('touchend',function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(k+(d<0?1:-1));x0=null;});})();</script>
 </body>
 </html>
