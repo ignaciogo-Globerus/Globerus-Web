@@ -129,5 +129,6 @@ L.querySelector('.x').onclick=hide;L.querySelector('.pv').onclick=function(e){e.
 L.addEventListener('click',function(e){if(e.target===L)hide();});
 document.addEventListener('keydown',function(e){if(!L.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1);});
 L.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});L.addEventListener('touchend',function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(k+(d<0?1:-1));x0=null;});})();</script>
+<script defer src="/analytics.js"></script>
 </body>
 </html>

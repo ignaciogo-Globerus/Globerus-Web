@@ -1,3 +1,6 @@
+/* Estadísticas de la web sin cookies y clics en «Google Play»: ver /analytics.js */
+(function () { try { if (window.__gbStats || document.querySelector('script[src="/analytics.js"]')) return; var s = document.createElement('script'); s.defer = true; s.src = '/analytics.js'; document.head.appendChild(s); } catch (_) {} })();
+
 /**
  * GLOBERUS — Interactivad ligera y rapida (Sin dependencias externas)
  */
