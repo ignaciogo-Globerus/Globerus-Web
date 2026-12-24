@@ -99,3 +99,6 @@
 .w3-plab b{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:var(--lime);color:#0b0f14;font-size:10.5px}
 .w3-plab-l{transform:translate(-8px,var(--dy))}.w3-plab-r{transform:translate(calc(-100% + 8px),var(--dy))}
 @media (max-width:760px){.w3-pwrap{padding-top:var(--ptm,26px)}.w3-plab{--dy:calc(-100% - var(--om));padding:1px;border:0;background:none}.w3-plab i{display:none}.w3-plab b{width:15px;height:15px;font-size:9px}.w3-plab-l,.w3-plab-r{transform:translate(-50%,var(--dy))}}
+.w3-txt{max-width:780px}
+.w3-txt p{color:var(--text-muted);line-height:1.65;margin:0 0 12px}
+.w3-faq{margin:6px 0 0;max-width:780px}
