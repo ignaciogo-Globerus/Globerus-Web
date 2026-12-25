@@ -247,3 +247,21 @@ function openIosModal(e){
   var i=f.querySelector('input[type=email]');if(i)setTimeout(function(){i.focus();},50);
   return false;}
 if(location.hash==='#ios')window.addEventListener('load',function(){openIosModal();});
+
+/* Portada: tarjetas de marchas justo después de Filosofía */
+(function(){
+  var car=document.querySelector('#tu-marcha .mx-marchas-carrusel'),fil=document.querySelector('#filosofia .container');
+  if(!car||!fil)return;
+  var br=document.createElement('div');br.className='fm-bridge';br.id='marchas-top';
+  br.innerHTML='<span class="pill-label">🏁 Tu marcha</span><h3>La constancia necesita una meta. ¿Cuál es la tuya?</h3><p>Elige tu marcha y el plan se organiza hasta ese día: sus puertos, tu tiempo y las semanas que te quedan.</p>';
+  fil.appendChild(br);fil.appendChild(car);
+  var t=car.querySelector('.mc-tit');
+  if(t)t.innerHTML='<b>38 marchas</b> con su perfil, sus puertos y tu tiempo estimado · <a href="marchas.html" class="mc-all">Ver todas →</a>';
+  var v=document.createElement('p');v.className='mx-vermarchas';v.innerHTML='<a href="#marchas-top">Ver las 38 marchas ↑</a>';
+  document.querySelector('#tu-marcha .container').appendChild(v);
+  var ha=document.querySelector('.hero .hero-actions');
+  if(ha){var a=document.createElement('a');a.href='#marchas-top';a.className='hero-marchas';a.textContent='o busca tu marcha (38) ↓';var ios=ha.querySelector('.ea-note');ha.insertBefore(a,ios||null);}
+  var st=document.createElement('style');
+  st.textContent='.fm-bridge{text-align:center;margin:56px auto 8px;max-width:720px;scroll-margin-top:90px}.fm-bridge h3{font-size:clamp(1.4rem,3vw,2rem);margin:12px 0 8px}.fm-bridge p{color:var(--text-muted)}.mc-all{color:var(--lime);font-weight:700;margin-left:4px}.mx-vermarchas{text-align:center;margin-top:28px}.mx-vermarchas a{color:var(--lime);font-weight:700}.hero-marchas{display:inline-block;margin-top:14px;color:var(--lime);font-weight:700}';
+  document.head.appendChild(st);
+})();
