@@ -15,13 +15,15 @@
       var t = e.target && e.target.closest ? e.target : null; if (!t) return;
       if (t.closest('a[href*="play.google.com"], .btn-google-play')) { try { navigator.sendBeacon(W + '/click', JSON.stringify({ p: location.pathname })); } catch (_) {} }
       if (t.closest('a[href*="#ios"], .ios-note a')) ev('ios');
+      var mc = t.closest('a.mc-link'); if (mc) { var m = /marchas\/([^./]+)/.exec(mc.getAttribute('href') || ''); if (m) ev('card:' + m[1]); }
+      if (t.closest('a[href="#marchas-top"]')) ev('ir:marchas');
     }, true);
     function ready(f) { if (document.readyState !== 'loading') f(); else document.addEventListener('DOMContentLoaded', f); }
     ready(function () {
       // Hasta dónde baja en la portada: se envía una sola vez, al salir, la última parte vista
       var home = /^\/(index\.html)?$/.test(location.pathname), last = '';
       if (home && 'IntersectionObserver' in window) {
-        var secs = document.querySelectorAll('section.hero, section[id]');
+        var secs = document.querySelectorAll('section.hero, section[id], #marchas-top');
         var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { var id = x.target.id || 'hero'; var all = [].slice.call(secs); if (!last || all.indexOf(x.target) > all.indexOf(document.getElementById(last) || all[0])) last = id; } }); }, { threshold: 0.35 });
         [].forEach.call(secs, function (x) { io.observe(x); });
       }
