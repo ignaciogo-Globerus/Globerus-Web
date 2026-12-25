@@ -260,7 +260,7 @@ if(location.hash==='#ios')window.addEventListener('load',function(){openIosModal
   var v=document.createElement('p');v.className='mx-vermarchas';v.innerHTML='<a href="#marchas-top">Ver las 38 marchas ↑</a>';
   document.querySelector('#tu-marcha .container').appendChild(v);
   var ha=document.querySelector('.hero .hero-actions');
-  if(ha){var a=document.createElement('a');a.href='#marchas-top';a.className='hero-marchas';a.textContent='o busca tu marcha (38) ↓';var ios=ha.querySelector('.ea-note');ha.insertBefore(a,ios||null);}
+  if(ha){var a=document.createElement('a');a.href='#marchas-top';a.className='hero-marchas';a.textContent='¿Cuál es tu marcha? ↓';var ios=ha.querySelector('.ea-note');ha.insertBefore(a,ios||null);}
   var st=document.createElement('style');
   st.textContent='.fm-bridge{text-align:center;margin:56px auto 8px;max-width:720px;scroll-margin-top:90px}.fm-bridge h3{font-size:clamp(1.4rem,3vw,2rem);margin:12px 0 8px}.fm-bridge p{color:var(--text-muted)}.mc-all{color:var(--lime);font-weight:700;margin-left:4px}.mx-vermarchas{text-align:center;margin-top:28px}.mx-vermarchas a{color:var(--lime);font-weight:700}.hero-marchas{display:inline-block;margin-top:14px;color:var(--lime);font-weight:700}';
   document.head.appendChild(st);
