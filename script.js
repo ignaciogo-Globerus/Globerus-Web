@@ -214,7 +214,7 @@ function enviarAvisame(e){
   if(location.hash==='#importar'){d.open=true;d.scrollIntoView();}
 })();
 
-/* Botones de descarga → Google Play (acceso anticipado) */
+/* Botones de descarga → Google Play */
 (function(){
   var links=document.querySelectorAll('a[href="#proximamente"]');
   links.forEach(function(a){
@@ -222,11 +222,10 @@ function enviarAvisame(e){
     var t=a.querySelector('.btn-text');
     if(t){
       var m=t.textContent.match(/^Prepara (.+?)( gratis)?$/);
-      t.textContent=m?('Prepara '+m[1]+' · Acceso anticipado'):'Acceso anticipado · Android';
-    }else if(/descargar/i.test(a.textContent)){a.textContent='Acceso anticipado';}
+      t.textContent=m?('Prepara '+m[1]):'Disponible en Android';
+    }else if(/descargar/i.test(a.textContent)){a.textContent='Descargar para Android';}
     var box=a.closest('.hero-actions,.pricing-cta-box');
-    if(box&&!box.querySelector('.ea-note')){var n=document.createElement('p');n.className='ea-note';
-      n.textContent='Versión en pruebas en Google Play: puede tener algún fallo. Tu opinión nos ayuda.';box.appendChild(n);
+    if(box&&!box.querySelector('.ea-note')){
       var q=document.createElement('p');q.className='ea-note ios-note';q.innerHTML='¿Tienes iPhone? <a href="/#ios" onclick="return openIosModal(event)">Avísame cuando llegue a iOS</a>';box.appendChild(q);}
   });
   if(links.length){var st=document.createElement('style');st.textContent='.ea-note{flex-basis:100%;width:100%;margin:10px 0 0;font-size:13px;color:var(--text-muted,#8995ab)}.ios-note{margin-top:4px}.ios-note a{color:var(--lime,#c8f23c);font-weight:600;text-decoration:underline;text-underline-offset:2px}';document.head.appendChild(st);}
