@@ -259,9 +259,9 @@ if(location.hash==='#ios')window.addEventListener('load',function(){openIosModal
   if(t)t.innerHTML='<b>38 marchas</b> con su perfil, sus puertos y tu tiempo estimado · <a href="marchas.html" class="mc-all">Ver todas →</a>';
   var v=document.createElement('p');v.className='mx-vermarchas';v.innerHTML='<a href="#marchas-top">Ver las 38 marchas ↑</a>';
   document.querySelector('#tu-marcha .container').appendChild(v);
-  var ha=document.querySelector('.hero .hero-actions');
-  if(ha){var a=document.createElement('a');a.href='#marchas-top';a.className='hero-marchas';a.textContent='¿Cuál es tu marcha? ↓';var ios=ha.querySelector('.ea-note');ha.insertBefore(a,ios||null);}
+  var pk=document.querySelector('.hero .hero-perks');   // debajo de los 5 puntos, antes de las capturas
+  if(pk){var w=document.createElement('p');w.className='hero-marchas-w';w.innerHTML='<a href="#marchas-top" class="hero-marchas">¿Cuál es tu marcha? ↓</a>';pk.parentNode.insertBefore(w,pk.nextSibling);}
   var st=document.createElement('style');
-  st.textContent='.fm-bridge{text-align:center;margin:56px auto 8px;max-width:720px;scroll-margin-top:90px}.fm-bridge h3{font-size:clamp(1.4rem,3vw,2rem);margin:12px 0 8px}.fm-bridge p{color:var(--text-muted)}.mc-all{color:var(--lime);font-weight:700;margin-left:4px}.mx-vermarchas{text-align:center;margin-top:28px}.mx-vermarchas a{color:var(--lime);font-weight:700}.hero-marchas{display:inline-block;margin-top:14px;color:var(--lime);font-weight:700}';
+  st.textContent='.fm-bridge{text-align:center;margin:56px auto 8px;max-width:720px;scroll-margin-top:90px}.fm-bridge h3{font-size:clamp(1.4rem,3vw,2rem);margin:12px 0 8px}.fm-bridge p{color:var(--text-muted)}.mc-all{color:var(--lime);font-weight:700;margin-left:4px}.mx-vermarchas{text-align:center;margin-top:28px}.mx-vermarchas a{color:var(--lime);font-weight:700}.hero-marchas-w{text-align:center;margin:22px 0 6px}.hero-marchas{display:inline-block;color:var(--lime);font-weight:700;font-size:1.15rem;text-decoration:none}.hero-marchas:hover{text-decoration:underline}';
   document.head.appendChild(st);
 })();
